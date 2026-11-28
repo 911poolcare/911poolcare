@@ -13,6 +13,7 @@ import {
   getCityServiceHeadline,
   getCityServiceHighlights,
   getCityServiceIntro,
+  getCityServiceMetaDescription,
   getCityServicePath,
   getCityHubPath,
 } from "@/lib/local-seo";
@@ -173,6 +174,21 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
           areaServed={city?.name}
         />
       ) : null}
+      {isRenovations ? (
+        <ServiceJsonLd
+          name={
+            city
+              ? `Pool renovation & replastering in ${city.name}, TX`
+              : "Pool renovation & replastering in Central Texas"
+          }
+          serviceType="Pool renovation and replastering"
+          description={
+            city ? getCityServiceMetaDescription(service, city) : service.metaDescription
+          }
+          url={`${site.urls.site}${pagePath}`}
+          areaServed={city?.name}
+        />
+      ) : null}
       <section className="relative overflow-hidden bg-gradient-to-br from-brand-900 via-brand-800 to-brand-700 text-white">
         <Container className="relative grid items-center gap-10 py-14 lg:grid-cols-2 lg:py-20">
           <div>
@@ -194,7 +210,9 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
             />
             {isRenovations ? (
               <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-brand-200">
-                Pool renovations & replastering · Austin & Central Texas
+                {city
+                  ? `Pool renovations & replastering · ${city.name}, TX`
+                  : "Pool renovations & replastering · Central Texas"}
               </p>
             ) : null}
             <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">

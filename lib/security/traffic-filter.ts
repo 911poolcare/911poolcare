@@ -15,10 +15,6 @@ const KNOWN_BOT_USER_AGENT_SNIPPETS = [
   "petalbot",
   "yandexbot",
   "baiduspider",
-  "gptbot",
-  "claudebot",
-  "anthropic-ai",
-  "ccbot",
   "crawler",
   "spider",
   "headlesschrome",
@@ -50,15 +46,20 @@ const ALLOWED_USER_AGENT_SNIPPETS = [
   "google-safety",
   "bingbot",
   "duckduckbot",
-  // ChatGPT / Claude search + user-initiated fetches. Training crawlers
-  // (GPTBot, ClaudeBot) stay in the block list below.
+  // Search, user-initiated, and training crawlers that cite pages in
+  // ChatGPT, Claude, Perplexity, and Google AI Overviews. Checked before
+  // the block list so a Linux or "crawler" token in the same UA still passes.
   "oai-searchbot",
   "chatgpt-user",
+  "gptbot",
   "claude-searchbot",
   "claude-user",
+  "claudebot",
+  "anthropic-ai",
   "perplexitybot",
   "perplexity-user",
   "google-extended",
+  "ccbot",
   "applebot",
   "meta-externalagent",
   "meta-externalfetcher",

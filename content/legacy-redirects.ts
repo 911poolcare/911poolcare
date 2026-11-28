@@ -199,15 +199,26 @@ export const legacyRedirects: LegacyRedirect[] = [
   // also: .../pool-leak-detection-repair-austin → /austin
   ...wixCityPageRedirects,
 
-  // Legacy Wix blog (no blog on new site yet)
-  { source: "/blog", destination: "/services", permanent: true },
-  { source: "/blog/:path*", destination: "/services", permanent: true },
+  // Legacy Wix blog. Finish and renovation posts belong on the renovation hub.
+  // Leak-specific posts are listed before the catch-all.
+  { source: "/blog", destination: "/services/pool-renovations", permanent: true },
+  { source: "/blog/:path*", destination: "/services/pool-renovations", permanent: true },
   {
     source: "/post/pool-crack-repair-in-austin",
     destination: "/services/pool-leak-detection/austin",
     permanent: true,
   },
-  { source: "/post/:slug", destination: "/services", permanent: true },
+  {
+    source: "/post/why-we-don-t-install-blue-base-for-quartzscapes-plaster",
+    destination: "/services/pool-renovations",
+    permanent: true,
+  },
+  {
+    source: "/post/worried-about-your-pool-during-the-freezing-weather",
+    destination: "/",
+    permanent: true,
+  },
+  { source: "/post/:slug", destination: "/services/pool-renovations", permanent: true },
 
   // Wix policy page — add a /privacy page later if needed
   { source: "/privacy-policy", destination: "/", permanent: true },
