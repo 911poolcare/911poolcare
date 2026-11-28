@@ -101,7 +101,7 @@ export const services: Service[] = [
       "Certified pool inspectors — not a general home inspection substitute",
       "Structure, plumbing, equipment, electrical, and safety evaluation",
       "Written report with photo documentation of findings",
-      "$360 standard pool or pool/spa inspection (exclusions apply)",
+      "$360 pool inspection, plus $120 for each additional body of water",
       "Cold water add-on available when water is below 70°F",
     ],
     metaDescription: inspectionSeo.metaDescription,

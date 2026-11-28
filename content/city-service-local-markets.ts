@@ -133,7 +133,7 @@ export const extraCityServiceLocal: Record<
       title: "Certified pool inspections for Cedar Park resale",
       paragraphs: [
         "Avery Ranch and Buttercup Creek listings often show a clean waterline over 15–25-year-old equipment. The buyer needs plaster condition, heater function, and whether the pool is actually losing water. A general home inspection does not cover that.",
-        "Chris performs the visit and writes the report. $360 covers a standard pool or pool/spa, up to two hours on site, with photos. On Cedar Park inspections we have set up a Leakalyzer when water loss needed a number. Full leak detection and pressure testing are still a separate service if the report flags them.",
+        "Chris performs the visit and writes the report. $360 covers the pool, plus $120 for each additional body of water, up to two hours on site, with photos. On Cedar Park inspections we have set up a Leakalyzer when water loss needed a number. Full leak detection and pressure testing are still a separate service if the report flags them.",
         "You can take the report to any contractor. Most clients ask us to quote the leak, equipment, or replaster items it turns up. Cedar Park inspection scheduling is from Leander, often within the week — call as soon as you are under contract if you are in option period.",
       ],
       typicalPools:
@@ -141,7 +141,7 @@ export const extraCityServiceLocal: Record<
       highlights: [
         "CPI-certified inspections by Chris",
         "Leakalyzer water-loss check when a Cedar Park inspection needs it",
-        "$360 standard pool or pool/spa inspection (exclusions apply)",
+        "$360 for the pool, plus $120 for each additional body of water",
         "Written report and photos for buyers, sellers, and agents",
         "Leak detection quoted separately if the report flags water loss",
         "Avery Ranch, Buttercup Creek, and Anderson Mill West resales",
@@ -150,7 +150,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does a pool inspection cost in Cedar Park?",
           answer:
-            "A standard pool or pool/spa inspection is $360 (exclusions apply). That is up to two hours on site with photos and a written report from Chris, our Certified Pool Inspector. Leak detection is separate if the pool is losing water.",
+            "A pool inspection is $360, plus $120 for each additional body of water such as a spa or catch basin (exclusions apply). That is up to two hours on site with photos and a written report from Chris, our Certified Pool Inspector. Leak detection is separate if the pool is losing water.",
         },
         {
           question: "Should I inspect an Avery Ranch or Buttercup Creek pool before I buy?",
@@ -283,7 +283,7 @@ export const extraCityServiceLocal: Record<
       title: "Certified pool inspections in Leander, including after a replaster",
       paragraphs: [
         "Crystal Falls and Block House Creek resales hide equipment age and plaster life under a full pool. Travisso buyers are looking at newer spas and automation that a general home inspector will not explain. Either way the report needs to be written by someone who inspects pools for a living.",
-        "Chris does the visit. $360 for a standard pool or pool/spa, up to two hours, photos included (exclusions apply). Leander inspection work has included a post-replaster look at the fill, dye checks, and the new waterline tile and pebble finish — that is separate from a real-estate inspection, and we keep those scopes straight.",
+        "Chris does the visit. $360 for the pool, plus $120 for each additional body of water, up to two hours, photos included (exclusions apply). Leander inspection work has included a post-replaster look at the fill, dye checks, and the new waterline tile and pebble finish — that is separate from a real-estate inspection, and we keep those scopes straight.",
         "If the report flags a leak or a dead heater, leak detection and equipment repair are available from the same shop. You are not required to hire us for the follow-up. Leander inspections are often available within the week.",
       ],
       typicalPools:
@@ -291,7 +291,7 @@ export const extraCityServiceLocal: Record<
       highlights: [
         "CPI-certified inspections by Chris",
         "Post-replaster tile and finish checks when that is the scope",
-        "$360 standard pool or pool/spa inspection (exclusions apply)",
+        "$360 for the pool, plus $120 for each additional body of water",
         "Written report and photos",
         "Shop is in Leander — often available within the week",
         "Leak detection and equipment repair quoted separately if the report flags them",
@@ -300,7 +300,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does a pool inspection cost in Leander?",
           answer:
-            "A standard pool or pool/spa inspection is $360 (exclusions apply). Chris, our Certified Pool Inspector, does the visit — up to two hours on site — and you get a written report with photos. Leak detection is not included.",
+            "A pool inspection is $360, plus $120 for each additional body of water such as a spa or catch basin (exclusions apply). Chris, our Certified Pool Inspector, does the visit — up to two hours on site — and you get a written report with photos. Leak detection is not included.",
         },
         {
           question: "Can you inspect a Leander pool during option period?",
@@ -433,7 +433,7 @@ export const extraCityServiceLocal: Record<
       title: "Pool inspections for Liberty Hill's newer resales and older lots",
       paragraphs: [
         "Santa Rita Ranch and Summerlyn houses are changing hands with pools that still look new and equipment that is no longer under the builder's attention. Buyers want the heater, automation, and spa documented. Older Highway 29 lots are the opposite problem: plaster and fittings that have been outside for decades.",
-        "Chris does the inspection. $360 for a standard pool or pool/spa, up to two hours, photos and a written report (exclusions apply). A visual inspection is not a pressure test of a long plumbing run. If we see water-loss signs, the report says to book leak detection, which we already do on these lots with dye, hydrophone, and listening gear.",
+        "Chris does the inspection. $360 for the pool, plus $120 for each additional body of water, up to two hours, photos and a written report (exclusions apply). A visual inspection is not a pressure test of a long plumbing run. If we see water-loss signs, the report says to book leak detection, which we already do on these lots with dye, hydrophone, and listening gear.",
         "Liberty Hill inspections are often available the same week from Leander. Call when the option period starts.",
       ],
       typicalPools:
@@ -441,7 +441,7 @@ export const extraCityServiceLocal: Record<
       highlights: [
         "CPI-certified inspections by Chris",
         "Santa Rita Ranch and Summerlyn resales, plus older Highway 29 lots",
-        "$360 standard pool or pool/spa inspection (exclusions apply)",
+        "$360 for the pool, plus $120 for each additional body of water",
         "Written report and photos for option period",
         "Leak detection recommended — not bundled — when a long run looks like it is losing water",
         "Same-week appointments often available",
@@ -450,7 +450,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does a pool inspection cost in Liberty Hill?",
           answer:
-            "A standard pool or pool/spa inspection is $360 (exclusions apply). Chris, our Certified Pool Inspector, spends up to two hours on site and delivers a written report with photos. Leak detection is a separate visit.",
+            "A pool inspection is $360, plus $120 for each additional body of water such as a spa or catch basin (exclusions apply). Chris, our Certified Pool Inspector, spends up to two hours on site and delivers a written report with photos. Leak detection is a separate visit.",
         },
         {
           question: "Is a builder walkthrough enough for a Santa Rita Ranch pool?",
@@ -583,7 +583,7 @@ export const extraCityServiceLocal: Record<
       title: "Pool inspections for Pflugerville resale, from Blackhawk to Falcon Pointe",
       paragraphs: [
         "A Blackhawk listing can hide a heater and plaster that are original to the house. A Falcon Pointe listing can hide a spa, in-floor cleaner, or automation board that still 'looks fine' with the pool full. General home inspectors are not set up for either one.",
-        "Chris performs the inspection and writes the report. $360 for a standard pool or pool/spa, up to two hours on site, photos included (exclusions apply). If the pool is losing water overnight — a common Pflugerville complaint — the report will say so and recommend leak detection. That test is not part of the inspection fee.",
+        "Chris performs the inspection and writes the report. $360 for the pool, plus $120 for each additional body of water, up to two hours on site, photos included (exclusions apply). If the pool is losing water overnight — a common Pflugerville complaint — the report will say so and recommend leak detection. That test is not part of the inspection fee.",
         "Most Pflugerville inspections are scheduled within 3–5 business days. If you are in option period, call when you go under contract.",
       ],
       typicalPools:
@@ -591,7 +591,7 @@ export const extraCityServiceLocal: Record<
       highlights: [
         "CPI-certified inspections by Chris",
         "Blackhawk plaster and equipment age, Falcon Pointe spas and automation",
-        "$360 standard pool or pool/spa inspection (exclusions apply)",
+        "$360 for the pool, plus $120 for each additional body of water",
         "Written report and photos",
         "Leak detection recommended separately when overnight loss shows up",
         "Most appointments within 3–5 business days",
@@ -600,7 +600,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does a pool inspection cost in Pflugerville?",
           answer:
-            "A standard pool or pool/spa inspection is $360 (exclusions apply). Chris, our Certified Pool Inspector, does the visit and you get a written report with photos. Leak detection is separate.",
+            "A pool inspection is $360, plus $120 for each additional body of water such as a spa or catch basin (exclusions apply). Chris, our Certified Pool Inspector, does the visit and you get a written report with photos. Leak detection is separate.",
         },
         {
           question: "Should I inspect a Blackhawk pool before buying?",
@@ -733,7 +733,7 @@ export const extraCityServiceLocal: Record<
       title: "Certified pool inspections for San Marcos buyers and sellers",
       paragraphs: [
         "Kissing Tree resales and established homes in Holland Hills and Sunset Acres both come with pools the listing photos cannot explain. One is a heavily used backyard pool with equipment that has seen every summer. The other may be an older shell with plaster and fittings at the end of their life. Houses near Texas State and downtown add a third case: pools that have changed hands more than once.",
-        "Chris does the inspection. $360 for a standard pool or pool/spa, up to two hours, written report and photos (exclusions apply). If the water loss might be river-corridor evaporation, we say what we can see and recommend a Leakalyzer detection rather than guessing in the report. That detection is a separate service.",
+        "Chris does the inspection. $360 for the pool, plus $120 for each additional body of water, up to two hours, written report and photos (exclusions apply). If the water loss might be river-corridor evaporation, we say what we can see and recommend a Leakalyzer detection rather than guessing in the report. That detection is a separate service.",
         "We schedule San Marcos from Leander and confirm timing when you call. If you are in option period, call as soon as you are under contract.",
       ],
       typicalPools:
@@ -741,7 +741,7 @@ export const extraCityServiceLocal: Record<
       highlights: [
         "CPI-certified inspections by Chris",
         "Kissing Tree, Holland Hills, Sunset Acres, and downtown San Marcos",
-        "$360 standard pool or pool/spa inspection (exclusions apply)",
+        "$360 for the pool, plus $120 for each additional body of water",
         "Written report and photos",
         "Evaporation versus leak called out — detection quoted separately",
         "Scheduled from Leander, timing confirmed when you call",
@@ -750,7 +750,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does a pool inspection cost in San Marcos?",
           answer:
-            "A standard pool or pool/spa inspection is $360 (exclusions apply). Chris, our Certified Pool Inspector, spends up to two hours on site and delivers a written report with photos. Leak detection is not included.",
+            "A pool inspection is $360, plus $120 for each additional body of water such as a spa or catch basin (exclusions apply). Chris, our Certified Pool Inspector, spends up to two hours on site and delivers a written report with photos. Leak detection is not included.",
         },
         {
           question: "Should I get a pool inspection on a Kissing Tree home?",
@@ -883,7 +883,7 @@ export const extraCityServiceLocal: Record<
       title: "Pool inspections for Dripping Springs resale and Hill Country spas",
       paragraphs: [
         "A Belterra or Caliterra listing photo will not show tile separating from plaster or a spa crack with calcium in it. We have found both on Dripping Springs leak calls. A buyer's inspection is the time to see them, along with the heater, salt system, and whether a long buried run is suspect.",
-        "Chris performs the inspection. $360 for a standard pool or pool/spa, up to two hours, photos and a written report (exclusions apply). The visit is visual and operational. It is not a dive with a hydrophone. If the report flags a spa crack, tile separation, or water loss, leak detection is the next step and it is priced separately.",
+        "Chris performs the inspection. $360 for the pool, plus $120 for each additional body of water, up to two hours, photos and a written report (exclusions apply). The visit is visual and operational. It is not a dive with a hydrophone. If the report flags a spa crack, tile separation, or water loss, leak detection is the next step and it is priced separately.",
         "We schedule Dripping Springs inspections from Leander and confirm timing when you call. Option-period clients should call as soon as they are under contract.",
       ],
       typicalPools:
@@ -891,7 +891,7 @@ export const extraCityServiceLocal: Record<
       highlights: [
         "CPI-certified inspections by Chris",
         "Spas, tile lines, and plaster called out — leak detection quoted if they look active",
-        "$360 standard pool or pool/spa inspection (exclusions apply)",
+        "$360 for the pool, plus $120 for each additional body of water",
         "Written report and photos for Belterra, Caliterra, and Headwaters buyers",
         "Well-water equipment and salt systems noted when they are on the pad",
         "Scheduled from Leander — timing confirmed when you call",
@@ -900,12 +900,12 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does a pool inspection cost in Dripping Springs?",
           answer:
-            "A standard pool or pool/spa inspection is $360 (exclusions apply). Chris, our Certified Pool Inspector, does the visit — up to two hours — and delivers a written report with photos. A spa dive and leak detection are separate.",
+            "A pool inspection is $360, plus $120 for each additional body of water such as a spa or catch basin (exclusions apply). Chris, our Certified Pool Inspector, does the visit — up to two hours — and delivers a written report with photos. A spa dive and leak detection are separate.",
         },
         {
           question: "Will the inspection catch a Dripping Springs spa leak?",
           answer:
-            "It will catch what we can see: cracks, calcium, tile pulling off the plaster, and equipment that is not running. Confirming an active leak with dye, a hydrophone, or pressure testing is leak detection, not part of the $360 inspection. The report will say when you need that next.",
+            "It will catch what we can see: cracks, calcium, tile pulling off the plaster, and equipment that is not running. Confirming an active leak with dye, a hydrophone, or pressure testing is leak detection, not part of the inspection fee. The report will say when you need that next.",
         },
         {
           question: "Can you inspect a Belterra or Caliterra pool during option period?",

@@ -179,9 +179,9 @@ export function InspectionPageExtras({ city }: InspectionPageExtrasProps) {
           <SectionHeading
             eyebrow="Pricing"
             title="Pool inspection pricing"
-            description="$360 for a standard pool or pool/spa inspection. Exclusions apply — see notes below."
+            description={inspectionPricing.summary}
           />
-          <div className="grid gap-6 lg:grid-cols-2">
+          <div className="grid gap-6 lg:grid-cols-3">
             <article className="rounded-2xl border border-brand-300 bg-brand-50 p-6 ring-2 ring-brand-200">
               <p className="text-sm font-semibold uppercase tracking-wider text-brand-700">
                 {inspectionPricing.base.label}
@@ -199,6 +199,18 @@ export function InspectionPageExtras({ city }: InspectionPageExtrasProps) {
               </ul>
               <p className="mt-5 text-xs leading-relaxed text-slate-600">
                 {inspectionPricing.base.note}
+              </p>
+            </article>
+
+            <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+              <p className="text-sm font-semibold uppercase tracking-wider text-slate-500">
+                {inspectionPricing.additionalBody.label}
+              </p>
+              <p className="mt-2 text-4xl font-bold text-slate-900">
+                +${inspectionPricing.additionalBody.price}
+              </p>
+              <p className="mt-5 text-sm leading-relaxed text-slate-600">
+                {inspectionPricing.additionalBody.description}
               </p>
             </article>
 

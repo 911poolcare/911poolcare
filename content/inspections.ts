@@ -108,8 +108,10 @@ export const inspectionRelatedServices = [
 ] as const;
 
 export const inspectionPricing = {
+  summary:
+    "$360 for the pool, plus $120 for each additional body of water such as a spa or catch basin. Exclusions apply — see notes below.",
   base: {
-    label: "Standard pool or pool/spa inspection",
+    label: "Pool inspection",
     price: 360,
     includes: [
       "Up to 2 hours on site",
@@ -117,7 +119,13 @@ export const inspectionPricing = {
       "Photo documentation",
       "Repair and safety recommendations",
     ],
-    note: "Exclusions apply. Pricing reflects a professional, certified inspection — not a basic walkthrough. Additional time on site beyond 2 hours may be billed if required due to pool complexity or conditions.",
+    note: "The $360 fee covers the pool. Exclusions apply. Pricing reflects a professional, certified inspection — not a basic walkthrough. Additional time on site beyond 2 hours may be billed if required due to pool complexity or conditions.",
+  },
+  additionalBody: {
+    label: "Each additional body of water",
+    price: 120,
+    description:
+      "A spa, catch basin, or any other separate body of water is $120 each, on top of the pool inspection.",
   },
   coldWaterAddOn: {
     label: "Cold water inspection add-on",
@@ -135,7 +143,7 @@ export const inspectionSeo = {
   subIntro:
     "Our inspections are performed by certified pool inspectors and are designed specifically for real estate transactions, homeowners, and investors who want an accurate assessment of a pool's condition.",
   metaDescription:
-    "Pool inspection near me in Austin & Central Texas — certified inspectors, $360 standard pool or pool/spa inspection (exclusions apply). Written report + photos. Call 512-947-2023.",
+    "Pool inspection near me in Austin & Central Texas — certified inspectors, $360 for the pool plus $120 per additional body of water. Written report + photos. Call 512-947-2023.",
   ctaLabel: "Schedule a Pool Inspection",
   schedulingNote: `Based in ${site.address.city}, we perform certified pool inspections across Central Texas. Call ${site.phone} or request service to confirm availability.`,
 } as const;
@@ -144,7 +152,7 @@ export const inspectionRealtorKit = {
   eyebrow: "For realtors",
   title: "A report you can put in the listing packet",
   description:
-    "Chris — our General Manager and PHTA Certified Pool Inspector — performs the visit and writes the report. $360 covers up to two hours on site, photos, and prioritized notes. Leak detection and pressure testing are separate if the pool is losing water. Share the sample report with buyers and agents so they know what they will receive.",
+    "Chris — our General Manager and PHTA Certified Pool Inspector — performs the visit and writes the report. $360 covers the pool, up to two hours on site, photos, and prioritized notes. Each additional body of water, such as a spa or catch basin, is $120. Leak detection and pressure testing are separate if the pool is losing water. Share the sample report with buyers and agents so they know what they will receive.",
   sampleHref: "/resources/sample-pool-inspection-report",
   sampleLabel: "View sample report",
 } as const;
@@ -157,7 +165,7 @@ export const sampleInspectionReport = {
     "This is a sample for illustration only. It is not a report on a real property, and it is not a substitute for an on-site inspection.",
   property: "Sample residence · Central Texas (address redacted)",
   inspector: "Chris · General Manager, PHTA Certified Pool Inspector (CPI)",
-  fee: "$360 standard pool / pool-spa inspection (up to 2 hours on site)",
+  fee: "$360 pool inspection, plus $120 for each additional body of water (up to 2 hours on site)",
   notIncluded: "Leak detection, pressure testing, and repairs are quoted separately when needed.",
   sections: [
     {

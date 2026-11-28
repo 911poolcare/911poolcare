@@ -156,7 +156,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
         "CPI-certified inspections by Chris — not a general home inspection add-on",
         "Built for Austin option periods: written report and photos after the visit",
         "Structure, plumbing, equipment, electrical, and safety on one checklist",
-        "$360 standard pool or pool/spa inspection (exclusions apply)",
+        "$360 for the pool, plus $120 for each additional body of water",
         "Clear language agents and lenders can use — not alarmist filler",
         "Optional leak detection or repair quotes if the report flags them",
       ],
@@ -164,7 +164,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
         {
           question: "Is a pool inspection required when buying a home in Austin?",
           answer:
-            "It is not a city mandate, but it is one of the highest-ROI inspections you can add in option period. General home inspectors are not pool specialists. A $360 certified pool inspection can flag a heater, plaster, or leak issue that would cost far more after you own the house.",
+            "It is not a city mandate, but it is one of the highest-ROI inspections you can add in option period. General home inspectors are not pool specialists. A $360 pool inspection, plus $120 for a spa or other extra body of water, can flag a heater, plaster, or leak issue that would cost far more after you own the house.",
         },
         {
           question: "How fast can you inspect a pool before an Austin closing?",
@@ -311,7 +311,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
         "CPI-certified inspections by Chris for Georgetown buyers and sellers",
         "Sun City equipment age and plaster condition documented in plain language",
         "Newer Wolf Ranch pools checked for construction and fitting issues",
-        "$360 standard pool or pool/spa inspection (exclusions apply)",
+        "$360 for the pool, plus $120 for each additional body of water",
         "Written report and photos for option period and listing prep",
         "Optional leak detection if the inspection finds water-loss signs",
       ],
@@ -319,7 +319,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
         {
           question: "Should I inspect a Sun City Georgetown pool before I buy?",
           answer:
-            "Yes. Many of those pools are original to the home and 15–25 years old. A general home inspection will not catch plaster life, heater condition, or leak signs the way a CPI-certified pool inspection will. The $360 visit is cheap insurance in a Sun City contract.",
+            "Yes. Many of those pools are original to the home and 15–25 years old. A general home inspection will not catch plaster life, heater condition, or leak signs the way a CPI-certified pool inspection will. The $360 pool inspection, plus $120 if there is a spa or other extra body of water, is cheap insurance in a Sun City contract.",
         },
         {
           question: "Do Wolf Ranch builders' walkthroughs replace a pool inspection?",
@@ -458,7 +458,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
       paragraphs: [
         "A Round Rock listing photo does not tell you the plaster age, whether the in-floor heads still pop, or if the heater has sat dead since last winter. Buyers in Teravista and Forest Creek are often looking at 15–25-year-old systems that still 'look fine' with water in them. Sellers who inspect before listing avoid discovering that in option period.",
         "The inspection covers structure and surface, plumbing and circulation, pumps, heaters, electrical and safety, visible leaks, and the deck, tile, and coping. In-floor systems get noted — a visual inspection is not a full head-by-head leak test, and we will say so if water-loss signs mean you need leak detection next.",
-        "Chris does the inspection and the report. $360 for a standard pool or pool/spa visit (exclusions apply), up to two hours on site, photos included. You can take the report to any contractor; most clients ask us to quote what it flags.",
+        "Chris does the inspection and the report. $360 for the pool, plus $120 for each additional body of water (exclusions apply), up to two hours on site, photos included. You can take the report to any contractor; most clients ask us to quote what it flags.",
       ],
       typicalPools:
         "2000s Teravista and Forest Creek resale pools, often with in-floor cleaning and original equipment; older Old Town gunite; newer Siena and Walsh Ranch pools on first or second sale.",
@@ -466,7 +466,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
         "CPI-certified inspections by Chris for Round Rock buyers and agents",
         "In-floor systems noted — and leak detection recommended when water loss shows",
         "2000s equipment age documented before you inherit a dead heater",
-        "$360 standard pool or pool/spa inspection (exclusions apply)",
+        "$360 for the pool, plus $120 for each additional body of water",
         "Written report and photos for option period",
         "Same company can quote leak, equipment, or renovation follow-up",
       ],
@@ -474,7 +474,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
         {
           question: "Should I get a pool inspection on a Teravista or Forest Creek home?",
           answer:
-            "Yes. Those pools are often original to a 2000s build. Plaster life, in-floor function, and equipment age will not show up clearly on a general home inspection. A $360 certified pool inspection is the right specialist visit in option period.",
+            "Yes. Those pools are often original to a 2000s build. Plaster life, in-floor function, and equipment age will not show up clearly on a general home inspection. A $360 pool inspection, plus $120 for each additional body of water, is the right specialist visit in option period.",
         },
         {
           question: "Does the inspection include testing every in-floor head?",

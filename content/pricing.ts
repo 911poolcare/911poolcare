@@ -92,10 +92,13 @@ export const pricing = {
   },
   inspection: {
     baseFee: 360,
+    additionalBodyOfWater: 120,
     coldWaterAddOn: 150,
     onSiteHours: 2,
     summary:
-      "$360 for a standard pool or pool/spa inspection — includes up to 2 hours on site, written report, and photo documentation. Exclusions apply.",
+      "$360 for a pool inspection, plus $120 for each additional body of water such as a spa or catch basin. Includes up to 2 hours on site, a written report, and photo documentation. Exclusions apply.",
+    additionalBodySummary:
+      "Each additional body of water — spa, catch basin, and similar — is $120.",
     coldWaterSummary:
       "Cold water add-on: +$150 when water temperature is below 70°F.",
   },

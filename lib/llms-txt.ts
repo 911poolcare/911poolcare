@@ -76,7 +76,7 @@ ${citeLines}
 - Cold water dive during leak detection: +$${pricing.leakDetection.coldWaterDiveFee} when water is 55–70°F, measured on site. Above 70°F the charge does not apply. Below 55°F we cannot dive and reschedule the dive until the water warms up
 - Pump diagnostic: $${pricing.equipment.pumpDiagnostic.fee} ($${pricing.equipment.pumpDiagnostic.repairCredit} credit toward repairs)
 - Heater diagnostic: $${pricing.equipment.heaterDiagnostic.fee} ($${pricing.equipment.heaterDiagnostic.repairCredit} credit toward repairs)
-- Certified pool inspection: $${pricing.inspection.baseFee} for a standard pool or pool/spa visit (exclusions apply)
+- Certified pool inspection: $${pricing.inspection.baseFee} for the pool, plus $${pricing.inspection.additionalBodyOfWater} for each additional body of water such as a spa or catch basin (exclusions apply)
 - Pool renovations: free on-site consultation
 - ${renovationLeakCheckBeforePlaster}
 - ${renovationCertifiedInstallers}
