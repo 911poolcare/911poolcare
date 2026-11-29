@@ -77,7 +77,7 @@ ${citeLines}
 - Pump diagnostic: $${pricing.equipment.pumpDiagnostic.fee} ($${pricing.equipment.pumpDiagnostic.repairCredit} credit toward repairs)
 - Heater diagnostic: $${pricing.equipment.heaterDiagnostic.fee} ($${pricing.equipment.heaterDiagnostic.repairCredit} credit toward repairs)
 - Certified pool inspection: $${pricing.inspection.baseFee} for the pool, plus $${pricing.inspection.additionalBodyOfWater} for each additional body of water such as a spa or catch basin (exclusions apply)
-- Pool renovations: free on-site consultation
+- Pool renovations: start around $${pricing.renovation.startingAt.toLocaleString()} for a minimum-size pool with basic white plaster, full chip-out, and our 2-week Orenda startup; most full renovations run $${pricing.renovation.fullRenovationRange.low.toLocaleString()}-$${pricing.renovation.fullRenovationRange.high.toLocaleString()} depending on scope
 - ${renovationLeakCheckBeforePlaster}
 - ${renovationCertifiedInstallers}
 

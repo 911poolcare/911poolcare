@@ -6,6 +6,27 @@ export const pricing = {
     consultationLabel: "Free renovation consultation",
     consultationDescription:
       "Complimentary on-site consultations for pool renovation and replaster projects.",
+    startingAt: 10000,
+    fullRenovationRange: {
+      low: 18000,
+      high: 30000,
+    },
+    startingSummary:
+      "Pool renovations start around $10,000 for a minimum-size pool with basic white plaster, a full chip-out of the old plaster, and our 2-week Orenda startup.",
+    fullRenovationSummary:
+      "Most full renovations — including tile, coping, and equipment upgrades — run $18,000 to $30,000 depending on scope.",
+    includedHeading: "What our replaster scope typically includes",
+    includedItems: [
+      "Drain the pool and prep the work area",
+      "Full chip-out of the old plaster down to the shotcrete shell",
+      "Pressure-test the plumbing before plaster so active leaks are caught first",
+      "Install the new plaster or selected finish",
+      "Replace return fittings / eyeballs",
+      "Replace drain covers",
+      "2-week Orenda startup with 6 visits and startup chemicals",
+    ],
+    includedNote:
+      "Final pricing depends on pool size, finish choice, tile, coping, equipment updates, access, and any leak or shell repairs discovered during prep.",
   },
   leakDetection: {
     poolOnlySinglePump: 650,

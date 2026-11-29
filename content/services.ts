@@ -71,14 +71,16 @@ export const services: Service[] = [
     slug: "pool-renovations",
     title: "Pool Renovations & Replastering",
     description:
-      "We leak-check every pool before plaster. Then Pebble Tec and Pebble Sheen by certified installers, other premium finishes, tile, coping, and full remodels. Free on-site consultation.",
+      "Pool renovations start around $10,000 for a minimum-size pool with basic white plaster, full chip-out, and our 2-week Orenda startup. Most full renovations with tile, coping, and equipment upgrades run $18,000 to $30,000 depending on scope.",
     image: serviceHeroImages["pool-renovations"].src,
     imageAlt: serviceHeroImages["pool-renovations"].alt,
     headline: "Pool renovation & replastering in Central Texas",
     intro:
-      "Worn plaster, cracked coping, or a pool that's ready for a refresh? We renovate and remodel residential and commercial pools across Austin and Central Texas — Pebble Tec and Pebble Sheen by certified installers, plus MicroFusion, Stonescapes, Quartzscapes, marcite, tile, and coping. We leak-check every pool before we plaster, so problems don't get sealed in. Start with a free on-site consultation and a clear plan.",
+      "Worn plaster, cracked coping, or a pool that's ready for a refresh? We renovate and remodel residential and commercial pools across Austin and Central Texas — Pebble Tec and Pebble Sheen by certified installers, plus MicroFusion, Stonescapes, Quartzscapes, marcite, tile, and coping. Pool renovations start around $10,000 for a minimum-size pool with basic white plaster, full chip-out, and our 2-week Orenda startup. Most full renovations with tile, coping, and equipment upgrades run $18,000 to $30,000 depending on scope. We leak-check every pool before we plaster, so problems don't get sealed in. Start with a free on-site consultation and a clear plan.",
     highlights: [
       "Leak-check every pool before plaster or resurfacing",
+      "Pool renovations start around $10,000; most full renovations run $18,000 to $30,000",
+      "Full chip-out, new return fittings / eyeballs, new drain covers, and 2-week Orenda startup",
       "Free on-site renovation consultation — no pressure",
       "Pebble Tec & Pebble Sheen applied only by certified installers",
       "MicroFusion, Stonescapes, Quartzscapes & marcite options",

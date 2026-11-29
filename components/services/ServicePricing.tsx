@@ -106,10 +106,29 @@ export function ServicePricing({ serviceSlug }: ServicePricingProps) {
   if (serviceSlug === "pool-renovations") {
     return (
       <div className="mt-8 rounded-2xl border border-brand-200 bg-brand-50 p-6">
-        <h3 className="text-lg font-semibold text-slate-900">
-          {pricing.renovation.consultationLabel}
-        </h3>
-        <p className="mt-2 text-sm text-slate-700">
+        <h3 className="text-lg font-semibold text-slate-900">Renovation pricing</h3>
+        <p className="mt-3 text-sm leading-relaxed text-slate-700">
+          {pricing.renovation.startingSummary}
+        </p>
+        <p className="mt-3 text-sm leading-relaxed text-slate-700">
+          {pricing.renovation.fullRenovationSummary}
+        </p>
+        <div className="mt-5 rounded-xl border border-brand-200 bg-white p-5">
+          <h4 className="font-semibold text-slate-900">
+            {pricing.renovation.includedHeading}
+          </h4>
+          <ul className="mt-3 space-y-2">
+            {pricing.renovation.includedItems.map((item) => (
+              <li key={item} className="text-sm leading-relaxed text-slate-700">
+                {item}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-sm leading-relaxed text-slate-600">
+            {pricing.renovation.includedNote}
+          </p>
+        </div>
+        <p className="mt-4 text-sm text-slate-700">
           {pricing.renovation.consultationDescription}
         </p>
         <p className="mt-3 text-sm text-slate-700">

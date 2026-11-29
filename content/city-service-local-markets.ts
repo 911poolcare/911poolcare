@@ -1,3 +1,4 @@
+import { pricing } from "@/content/pricing";
 import { site } from "@/content/site";
 import type { CityServiceLocal } from "@/content/city-service-local";
 
@@ -123,7 +124,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does Cedar Park pool replastering cost?",
           answer:
-            "Replaster is quoted after a free on-site consultation. Price depends on the shell, tile, coping, and whether a leak has to be repaired first. We do not publish a flat replaster price.",
+            `${pricing.renovation.startingSummary} ${pricing.renovation.fullRenovationSummary} Final pricing still depends on the shell, tile, coping, and whether leak repair is needed before plaster.`,
         },
       ],
     },
@@ -273,7 +274,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does Leander pool replastering cost?",
           answer:
-            "It is quoted after a free on-site consultation. Shell size, tile, coping, and any leak detection / repair change the number. We do not publish a flat replaster price.",
+            `${pricing.renovation.startingSummary} ${pricing.renovation.fullRenovationSummary} Shell size, tile, coping, and any leak detection / repair still change the final quote.`,
         },
       ],
     },
@@ -423,7 +424,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does Liberty Hill pool replastering cost?",
           answer:
-            "Replaster is quoted after a free consultation. Lot access, tile, coping, and any leak detection / repair change the price. We do not publish a flat number.",
+            `${pricing.renovation.startingSummary} ${pricing.renovation.fullRenovationSummary} Lot access, tile, coping, and any leak detection / repair still change the final quote.`,
         },
       ],
     },
@@ -573,7 +574,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does Pflugerville pool replastering cost?",
           answer:
-            "It is quoted after a free on-site consultation. Shell, tile, coping, access, and any leak detection / repair all change the price. We do not publish a flat replaster number.",
+            `${pricing.renovation.startingSummary} ${pricing.renovation.fullRenovationSummary} Shell, tile, coping, access, and any leak detection / repair still change the final quote.`,
         },
       ],
     },
@@ -723,7 +724,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does San Marcos pool replastering cost?",
           answer:
-            "It is quoted after a free on-site consultation. The shell, tile, coping, and any leak detection / repair change the price. We do not publish a flat replaster price.",
+            `${pricing.renovation.startingSummary} ${pricing.renovation.fullRenovationSummary} The shell, tile, coping, and any leak detection / repair still change the final quote.`,
         },
       ],
     },
@@ -873,7 +874,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does Dripping Springs pool replastering cost?",
           answer:
-            "It is quoted after a free on-site consultation. Spa cracks, tile, coping, rock access, and the finish you choose all change the price. We do not publish a flat replaster number.",
+            `${pricing.renovation.startingSummary} ${pricing.renovation.fullRenovationSummary} Spa cracks, tile, coping, rock access, and the finish you choose still change the final quote.`,
         },
       ],
     },

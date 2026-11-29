@@ -97,6 +97,62 @@ export function RenovationPageExtras({ city }: RenovationPageExtrasProps) {
         </Container>
       </Section>
 
+      <Section muted>
+        <Container>
+          <SectionHeading
+            eyebrow="Renovation pricing"
+            title="Base pricing for replaster and full renovations"
+            description="Published starting points so you can ballpark a project before the on-site consultation."
+          />
+          <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
+            <div className="grid gap-6 sm:grid-cols-2">
+              <article className="rounded-2xl border border-brand-300 bg-brand-50 p-6 ring-2 ring-brand-200">
+                <p className="text-sm font-semibold uppercase tracking-wider text-brand-700">
+                  Starting replaster scope
+                </p>
+                <p className="mt-2 text-4xl font-bold text-slate-900">
+                  ${pricing.renovation.startingAt.toLocaleString()}
+                </p>
+                <p className="mt-5 text-sm leading-relaxed text-slate-700">
+                  {pricing.renovation.startingSummary}
+                </p>
+              </article>
+              <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                <p className="text-sm font-semibold uppercase tracking-wider text-slate-500">
+                  Most full renovations
+                </p>
+                <p className="mt-2 text-4xl font-bold text-slate-900">
+                  ${pricing.renovation.fullRenovationRange.low.toLocaleString()}-${pricing.renovation.fullRenovationRange.high.toLocaleString()}
+                </p>
+                <p className="mt-5 text-sm leading-relaxed text-slate-600">
+                  {pricing.renovation.fullRenovationSummary}
+                </p>
+              </article>
+            </div>
+
+            <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+              <h3 className="text-lg font-semibold text-slate-900">
+                {pricing.renovation.includedHeading}
+              </h3>
+              <ul className="mt-4 space-y-3">
+                {pricing.renovation.includedItems.map((item) => (
+                  <li key={item} className="flex gap-3 text-sm leading-relaxed text-slate-700">
+                    <CheckCircle2
+                      className="mt-0.5 h-5 w-5 shrink-0 text-brand-600"
+                      aria-hidden
+                    />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-4 text-sm leading-relaxed text-slate-600">
+                {pricing.renovation.includedNote}
+              </p>
+            </article>
+          </div>
+        </Container>
+      </Section>
+
       {progressSets.length > 0 ? (
         <JobProgressGallery
           sets={progressSets}

@@ -153,6 +153,14 @@ export const renovationQualityChecklist = {
 
 export const renovationFaqs = [
   {
+    question: "How much does pool replastering or renovation cost?",
+    answer: `${pricing.renovation.startingSummary} ${pricing.renovation.fullRenovationSummary} ${pricing.renovation.includedNote}`,
+  },
+  {
+    question: "What is included in your replaster scope?",
+    answer: `A typical replaster scope includes draining the pool, a full chip-out of the old plaster down to the shotcrete shell, pressure-testing the plumbing before plaster, installing the new finish, replacing return fittings / eyeballs and drain covers, and a 2-week Orenda startup with 6 visits and startup chemicals.`,
+  },
+  {
     question: "How do I know if my pool needs replastering?",
     answer:
       "Common signs include rough or stained plaster, visible rebar spots, peeling or delaminating surfaces, persistent staining that won't clean off, and pools that are 10–20+ years old. If you're unsure, our free renovation consultation is the best place to start.",
