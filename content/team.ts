@@ -32,14 +32,6 @@ export const teamMembers: TeamMember[] = [
     credentials: ["RAIL #666617", "Installer of Record"],
     services: ["pool-leak-detection", "pool-equipment-repair"],
   },
-  {
-    id: "steven",
-    name: "Steven",
-    role: "Field Technician",
-    focus:
-      "Handles leak detection, pool repairs, and general field repair work with clear communication on every job.",
-    services: ["pool-leak-detection"],
-  },
 ] as const;
 
 export function getTeamForService(
