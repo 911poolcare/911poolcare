@@ -15,7 +15,7 @@ export const poolEquipment = {
   shortDescription:
     "Repair and replacement for pool pumps, filters, heaters, automation, lights, and related equipment.",
   metaDescription:
-    `Pool repair in Austin & Central Texas — pumps, filters, heaters, automation, lights & more. ${site.raicLicensed.shortLabel} · ${site.railCertified.label}. Fast diagnostics. Call 512-947-2023.`,
+    "Pool pump, heater or automation not working? Licensed pool equipment repair and replacement across Greater Austin. $150 diagnostics with a $50 repair credit.",
 } as const;
 
 export function poolEquipmentPhrase(): string {
@@ -37,7 +37,7 @@ export const equipmentFaqs = [
   {
     question: "My pool heater will not ignite. Can you fix it?",
     answer:
-      "Yes. Ignition failures are common on gas heaters in Central Texas — igniters, gas valves, control boards, and airflow issues. The $150 heater diagnostic includes a $50 credit toward approved repairs.",
+      "Yes. Ignition failures are common on gas heaters in Central Texas — igniters, gas valves, control boards, and airflow issues. Standard equipment diagnostics are $150 and include a $50 credit toward approved repairs.",
   },
   {
     question: "Do you replace salt chlorine generator cells?",

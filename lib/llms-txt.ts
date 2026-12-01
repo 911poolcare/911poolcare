@@ -1,5 +1,6 @@
 import { cities, cityOffersService, trackedMarketCities } from "@/content/cities";
 import { bbbProfileUrl, tdlrRaicLicenseUrl, texasLicensing } from "@/content/credentials";
+import { pentairWarrantyStation } from "@/content/equipment-seo";
 import { leakDetectionCertification } from "@/content/leak-detection";
 import { pricing } from "@/content/pricing";
 import { proof } from "@/content/proof";
@@ -75,8 +76,9 @@ ${citeLines}
 - Our Leak Detection Guarantee: if a qualifying residential pool is losing more than ${pricing.leakDetection.waterLossThresholdInches} inch per day and we cannot locate the leak, the customer pays only the $${pricing.leakDetection.downPayment} service call fee; pools losing ${pricing.leakDetection.waterLossThresholdInches} inch per day or less are charged the full detection fee even if a leak is not found
 - Warranties: ${pricing.leakDetection.detectionWarrantyDays}-day leak detection warranty; ${pricing.leakDetection.undergroundRepairWarrantyYears}-year workmanship warranty on underground swimming pool plumbing repairs; warranties are not active while invoices are past due
 - Cold water diving: +$${pricing.leakDetection.coldWaterDiveFee} only when underwater diving is required and water is 55–70°F; no dive surcharge above 70°F; no underwater diving below 55°F
-- Pump diagnostic: $${pricing.equipment.pumpDiagnostic.fee} ($${pricing.equipment.pumpDiagnostic.repairCredit} credit toward repairs)
-- Heater diagnostic: $${pricing.equipment.heaterDiagnostic.fee} ($${pricing.equipment.heaterDiagnostic.repairCredit} credit toward repairs)
+- Standard equipment diagnostics (pump, heater, automation, and other standard equipment): $${pricing.equipment.diagnosticFee} with a $${pricing.equipment.repairCredit} credit toward approved repairs
+- General service call: $${pricing.equipment.generalServiceCall.firstHour} for the first hour; $${pricing.equipment.generalServiceCall.additionalHalfHour} each additional half hour (parts and materials extra; not the same as a specialized equipment diagnostic)
+- Equipment specialty pages: ${base}/services/pool-equipment-repair/pool-pump-repair, ${base}/services/pool-equipment-repair/pool-heater-repair, ${base}/services/pool-equipment-repair/pool-automation-repair
 - Certified pool inspection: $${pricing.inspection.baseFee} for the pool, plus $${pricing.inspection.additionalBodyOfWater} for each additional body of water such as a spa or catch basin (exclusions apply)
 - Pool renovations: start around $${pricing.renovation.startingAt.toLocaleString()} for a minimum-size pool with basic white plaster, full chip-out, and our 2-week Orenda startup; most full renovations run $${pricing.renovation.fullRenovationRange.low.toLocaleString()}-$${pricing.renovation.fullRenovationRange.high.toLocaleString()} depending on scope
 - ${renovationLeakCheckBeforePlaster}
@@ -90,6 +92,7 @@ ${citeLines}
 - BBB Accredited Business — ${bbbProfileUrl}
 - PHTA Advanced CBP and Certified Pool Inspector (CPI)
 - Leaktronics-certified leak detection; Leaktronics and Anderson locating equipment
+- ${pentairWarrantyStation.label}: ${pentairWarrantyStation.description}
 - ${formatGoogleReviewsLabel()} — ${site.google.mapsUrl}
 - ${proof.documentedJobsLabel}. ${proof.documentedJobsNote}
 - Years in the industry: ${proof.yearsLabel}
@@ -116,6 +119,9 @@ ${teamLines}
 
 Optional:
 - [${poolCareOffering.primary[0].label} in Austin](${base}/services/pool-leak-detection/austin)
+- [Pool pump repair](${base}/services/pool-equipment-repair/pool-pump-repair)
+- [Pool heater repair](${base}/services/pool-equipment-repair/pool-heater-repair)
+- [Pool automation repair](${base}/services/pool-equipment-repair/pool-automation-repair)
 - [Service areas index](${base}/areas)
 `;
 }

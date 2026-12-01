@@ -4,6 +4,7 @@ import {
   getAllServiceSlugs,
   getServiceBySlug,
 } from "@/content/services";
+import { equipmentSeo } from "@/content/equipment-seo";
 import { inspectionSeo } from "@/content/inspections";
 import { leakDetectionSeo } from "@/content/leak-detection";
 import { renovationSeo } from "@/content/renovations";
@@ -32,13 +33,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       : slug === "pool-leak-detection"
         ? { absolute: leakDetectionSeo.titleAbsolute }
         : slug === "pool-equipment-repair"
-          ? "Pool Equipment Repair & Replacement | Central Texas"
+          ? { absolute: equipmentSeo.titleAbsolute }
           : slug === "pool-inspections"
             ? inspectionSeo.title
             : service.title;
 
   const titleForSocial =
-    typeof title === "string" ? title : leakDetectionSeo.titleAbsolute;
+    typeof title === "string"
+      ? title
+      : slug === "pool-equipment-repair"
+        ? equipmentSeo.titleAbsolute
+        : leakDetectionSeo.titleAbsolute;
 
   const canonical = `${site.urls.site}/services/${slug}`;
 
@@ -63,11 +68,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
             "pool inspection Austin TX",
           ]
         : slug === "pool-equipment-repair"
-          ? [
-              "pool repair Austin TX",
-              "pool equipment repair Austin",
-              "swimming pool repair in austin",
-            ]
+          ? [...equipmentSeo.keywords]
           : undefined,
     alternates: {
       canonical,

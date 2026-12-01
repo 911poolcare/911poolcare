@@ -2,6 +2,10 @@ import type { City } from "@/content/cities";
 import type { Service } from "@/content/services";
 import { getCityServiceLocal } from "@/content/city-service-local";
 import {
+  equipmentRepairSlug,
+  equipmentSeo,
+} from "@/content/equipment-seo";
+import {
   getCityLeakDetectionIntro,
   getCityLeakDetectionMeta,
   leakDetectionSeo,
@@ -18,9 +22,24 @@ import { site } from "@/content/site";
 
 const cityServiceTitles: Record<string, string> = {
   "pool-leak-detection": "Pool Leak Detection & Repair",
-  "pool-equipment-repair": "Pool Equipment Repair & Replacement",
+  "pool-equipment-repair": "Pool Equipment Repair",
   "pool-renovations": "Pool Renovation & Replastering",
   "pool-inspections": "Pool Inspections",
+};
+
+const equipmentCityMeta: Record<string, string> = {
+  austin:
+    "Pool pump, heater or automation issues in Austin? Licensed equipment repair and replacement. $150 diagnostics with a $50 repair credit. Call 512-947-2023.",
+  "cedar-park":
+    "Pool equipment repair in Cedar Park, TX — pumps, heaters, filters and automation. $150 diagnostics with a $50 repair credit. Call 512-947-2023.",
+  leander:
+    "Pool equipment repair in Leander, TX — pumps, heaters, automation and pad electrical. $150 diagnostics with a $50 repair credit. Call 512-947-2023.",
+  "round-rock":
+    "Pool equipment repair in Round Rock, TX — pumps, heaters, automation and filters. $150 diagnostics with a $50 repair credit. Call 512-947-2023.",
+  georgetown:
+    "Pool equipment repair in Georgetown, TX — pumps, heaters and automation for residential pads. $150 diagnostics with a $50 repair credit. Call 512-947-2023.",
+  pflugerville:
+    "Pool equipment repair in Pflugerville, TX — pumps, heaters, automation and salt systems. $150 diagnostics with a $50 repair credit. Call 512-947-2023.",
 };
 
 const priorityCityIntros: Record<string, Record<string, string>> = {
@@ -46,6 +65,9 @@ export function getCityServiceHeadline(service: Service, city: City): string {
   }
   if (service.slug === leakDetectionSlug) {
     return leakDetectionSeo.cityHeadline(city.name);
+  }
+  if (service.slug === equipmentRepairSlug) {
+    return equipmentSeo.cityHeadline(city.name);
   }
   const label = cityServiceTitles[service.slug] ?? service.title;
   return `${label} in ${city.name}, TX`;
@@ -90,6 +112,13 @@ export function getCityServiceMetaDescription(service: Service, city: City): str
     return getCityLeakDetectionMeta(city.slug, city.name);
   }
 
+  if (service.slug === equipmentRepairSlug) {
+    return (
+      equipmentCityMeta[city.slug] ??
+      `Pool Equipment Repair in ${city.name}, TX. Licensed diagnostics for pumps, heaters and automation. $150 with a $50 repair credit. Call ${site.phone}.`
+    );
+  }
+
   const label = cityServiceTitles[service.slug] ?? service.title;
   const hub = getCityHub(city.slug);
   if (hub) {
@@ -104,6 +133,9 @@ export function getCityServicePageTitle(service: Service, city: City): string {
   }
   if (service.slug === leakDetectionSlug) {
     return leakDetectionSeo.titleTemplate(city.name);
+  }
+  if (service.slug === equipmentRepairSlug) {
+    return equipmentSeo.titleTemplate(city.name);
   }
   const label = cityServiceTitles[service.slug] ?? service.title;
   return `${label} ${city.name} TX`;

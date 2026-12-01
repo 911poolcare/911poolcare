@@ -73,7 +73,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
       title: "Pool equipment repair for Austin's mix of old pads and new automation",
       paragraphs: [
         "An equipment pad in Tarrytown does not look like one in Circle C. Central Austin still has a lot of single-speed pumps, aging filters, and heaters that get used hard in spring and fall. Southwest and west Austin homes more often have variable-speed pumps, salt systems, and automation (EasyTouch, OmniLogic, iAquaLink) that fail at boards, load centers, and actuators rather than at the motor.",
-        "We start with a real diagnosis — $120 for pumps and $150 for heaters, each with a $50 credit toward approved repairs — instead of swapping parts until something sticks. Danielle leads equipment and electrical work as our RAIL-certified Installer of Record, which matters on Austin jobs where a heater, light, or timeclock needs licensed electrical work, not a guess.",
+        "We start with a real diagnosis — $150 for standard equipment diagnostics, with a $50 credit toward approved repairs — instead of swapping parts until something sticks. Danielle leads equipment and electrical work as our RAIL-certified Installer of Record, which matters on Austin jobs where a heater, light, or timeclock needs licensed electrical work, not a guess.",
         "Whether the pad is crammed behind a fence in South Austin or sitting on a hillside run in Northwest Hills, we repair or replace pumps, filters, heaters, automation, and lights so the system matches how you actually use the pool.",
       ],
       typicalPools:
@@ -82,7 +82,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
         "Pump, filter, heater, light, and automation repair across Austin",
         "Variable-speed and salt-system work common on newer southwest Austin pads",
         "RAIL-certified electrical for heaters, lights, and timeclocks",
-        "Pump diagnostic $120 and heater diagnostic $150 — $50 credit toward repairs",
+        "Equipment diagnostics $150 — $50 credit toward repairs",
         "Boards, actuators, and load centers — not just motors",
         `${site.raicLicensed.inline}`,
       ],
@@ -227,7 +227,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
         "Georgetown equipment jobs are often either a Sun City pad that has run the same pump for 20 years, or a Wolf Ranch system that is still new and already throwing errors. We repair and replace pumps, filters, heaters, automation, and lights — with licensed electrical work when the job needs it.",
       title: "Equipment repair for Georgetown's retirement-community pads and new builds",
       paragraphs: [
-        "Sun City and the older Georgetown neighborhoods keep us on heaters and pumps that have been in the weather since the original build. Those motors still run until they do not, and a failed heater in January matters more here than in a summer-only backyard. We diagnose first — $120 pump, $150 heater, $50 credit toward approved repairs — then replace what is actually failed.",
+        "Sun City and the older Georgetown neighborhoods keep us on heaters and pumps that have been in the weather since the original build. Those motors still run until they do not, and a failed heater in January matters more here than in a summer-only backyard. We diagnose first — $150 standard equipment diagnostic, $50 credit toward approved repairs — then replace what is actually failed.",
         "Wolf Ranch and newer Georgetown pads more often need board-level automation work, salt-cell replacements, and variable-speed pumps that were set wrong or never commissioned well. We work on Pentair, Jandy, Hayward, and similar equipment without forcing a brand change unless the old system is obsolete.",
         "Danielle leads equipment and electrical as our RAIL-certified Installer of Record. That matters on Georgetown jobs where a timeclock, heater, or light needs to be done to code, not jumpered to 'get you through the weekend.'",
       ],
@@ -238,7 +238,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
         "Pump and filter replacements on 15–25-year-old Georgetown pads",
         "Automation and salt-system work on newer Wolf Ranch builds",
         "RAIL-certified electrical for heaters, lights, and timeclocks",
-        "Pump diagnostic $120 / heater diagnostic $150 — $50 repair credit",
+        "Equipment diagnostics $150 — $50 credit toward approved repairs",
         `${site.raicLicensed.inline}`,
       ],
       faqs: [
@@ -382,7 +382,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
         "Round Rock equipment pads work hard — families swim all summer, in-floor booster pumps run extra circuits, and 2000s filters and heaters are at replacement age. We diagnose pumps, filters, heaters, automation, and lights, then repair or replace them with licensed electrical work when needed.",
       title: "Equipment repair for Round Rock family pools and in-floor pads",
       paragraphs: [
-        "A Teravista or Forest Creek pad is often busier than a retirement-community pad: longer pump hours, a booster for in-floor heads, a heater that gets used for weekend swims, and a filter that has not been opened in years. When something fails in July, the pool is not optional. We diagnose pumps for $120 and heaters for $150, each with a $50 credit toward approved repairs.",
+        "A Teravista or Forest Creek pad is often busier than a retirement-community pad: longer pump hours, a booster for in-floor heads, a heater that gets used for weekend swims, and a filter that has not been opened in years. When something fails in July, the pool is not optional. Standard equipment diagnostics are $150, with a $50 credit toward approved repairs.",
         "Older Old Town equipment is simpler and often original. Newer Siena and Walsh Ranch pads more often have variable-speed pumps and automation that fail at boards and actuators. We work across that range — Pentair, Jandy, Hayward, and similar — and we will not replace a pump when the real problem is a leak on the suction side.",
         "Danielle leads equipment and electrical as our RAIL-certified Installer of Record. Round Rock jobs that need a heater circuit, timeclock, or bonding done correctly go through that license, not a jumper wire.",
       ],
@@ -393,7 +393,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
         "Pump, filter, and heater replacements on 2000s family pools",
         "Variable-speed and automation work on newer Siena / Walsh Ranch builds",
         "RAIL-certified electrical for heaters, lights, and timeclocks",
-        "Pump diagnostic $120 / heater diagnostic $150 — $50 repair credit",
+        "Equipment diagnostics $150 — $50 credit toward approved repairs",
         `${site.raicLicensed.inline}`,
       ],
       faqs: [
@@ -405,7 +405,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
         {
           question: "Do you replace pool pumps in Forest Creek and Teravista?",
           answer:
-            "Yes. Those 2000s pads are at typical pump and filter replacement age. We can repair when it makes sense, or upgrade to a variable-speed pump when the old single-speed is done. Diagnosis is $120 with a $50 credit toward approved work.",
+            "Yes. Those 2000s pads are at typical pump and filter replacement age. We can repair when it makes sense, or upgrade to a variable-speed pump when the old single-speed is done. Diagnosis is $150 with a $50 credit toward approved work.",
         },
         {
           question: "Can you fix a pool heater that will not fire in Round Rock?",

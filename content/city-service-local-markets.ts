@@ -60,7 +60,7 @@ export const extraCityServiceLocal: Record<
       title: "Pool equipment repair for Cedar Park's long swim season",
       paragraphs: [
         "A pump or filter that was marginal in May is usually failed by July in Avery Ranch and Buttercup Creek. Those 1990s–2000s pads still have a lot of single-speed pumps and cartridge filters that load up in heavy family use. Newer Twin Creeks and Cypress Canyon homes more often fail at variable-speed drives, salt systems, and automation boards.",
-        "We have replaced cartridge filters on Cedar Park pads and we diagnose before we swap parts. Pump diagnostics are $120 and heater diagnostics are $150, each with a $50 credit toward approved repairs. Danielle holds the RAIL license and is Installer of Record for heaters, lights, and timeclocks.",
+        "We have replaced cartridge filters on Cedar Park pads and we diagnose before we swap parts. Standard equipment diagnostics are $150, each with a $50 credit toward approved repairs. Danielle holds the RAIL license and is Installer of Record for heaters, lights, and timeclocks.",
         `${site.raicLicensed.inline}. Cedar Park appointments are often available within the week from our Leander shop.`,
       ],
       typicalPools:
@@ -68,7 +68,7 @@ export const extraCityServiceLocal: Record<
       highlights: [
         "Pump, filter, heater, light, and automation repair in Cedar Park",
         "Cartridge filter replacements on local equipment pads",
-        "Pump diagnostic $120 and heater diagnostic $150 — $50 credit toward repairs",
+        "Equipment diagnostics $150 — $50 credit toward repairs",
         "Danielle, RAIL-certified Installer of Record, leads electrical work",
         "Salt systems and variable-speed drives on newer Cedar Park pools",
         `${site.raicLicensed.inline}`,
@@ -77,7 +77,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does a pool pump diagnostic cost in Cedar Park?",
           answer:
-            "A pump diagnostic is $120 and a heater diagnostic is $150. Each includes a $50 credit toward the repair if you approve the work. We say what failed before we replace the unit.",
+            "Standard equipment diagnostics are $150. Each includes a $50 credit toward the repair if you approve the work. We say what failed before we replace the unit.",
         },
         {
           question: "Can you replace a cartridge filter in Cedar Park?",
@@ -210,14 +210,14 @@ export const extraCityServiceLocal: Record<
       title: "Heaters, booster pumps, and variable-speed upgrades in Leander",
       paragraphs: [
         "Crystal Falls and Block House Creek pads are old enough that heaters, boosters, and single-speed pumps fail in the same summer. Travisso and Palmera Ridge more often need variable-speed drives, salt systems, and automation looked at before anyone condemns the whole pad.",
-        "Labeled Leander jobs include a gas heater replacement, a booster pump replacement, and a variable-speed pump upgrade. Pump diagnostics are $120 and heater diagnostics are $150, each with a $50 credit toward approved repairs.",
+        "Labeled Leander jobs include a gas heater replacement, a booster pump replacement, and a variable-speed pump upgrade. Standard equipment diagnostics are $150, each with a $50 credit toward approved repairs.",
         "Danielle is Installer of Record (RAIL) for the electrical side — heaters, lights, and timeclocks. The shop is in Leander, so these calls are often on the schedule within the week.",
       ],
       typicalPools:
         "Aging heaters and booster pumps in Crystal Falls and Block House Creek; variable-speed pumps and automation on Travisso, Bar W Ranch, and Palmera Ridge.",
       highlights: [
         "Gas heater, booster pump, and variable-speed pump work already done in Leander",
-        "Pump diagnostic $120 and heater diagnostic $150 — $50 credit toward repairs",
+        "Equipment diagnostics $150 — $50 credit toward repairs",
         "Danielle, RAIL-certified Installer of Record",
         "Crystal Falls through Travisso from the Leander shop",
         "Appointments often available within the week",
@@ -232,7 +232,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "Do you upgrade single-speed pumps to variable-speed in Leander?",
           answer:
-            "Yes. We have done variable-speed pump upgrades here, along with booster pump replacements. The $120 pump diagnostic applies toward the approved repair.",
+            "Yes. We have done variable-speed pump upgrades here, along with booster pump replacements. The $150 pump diagnostic includes a $50 credit toward the approved repair.",
         },
         {
           question: "Who is licensed for Leander pool electrical work?",
@@ -360,14 +360,14 @@ export const extraCityServiceLocal: Record<
       title: "Pool equipment repair on Liberty Hill's longer pads",
       paragraphs: [
         "A Santa Rita Ranch or Summerlyn pad is often a long walk from the water, with variable-speed pumps, a heater, and automation that have been running since the house was built. Older lots along Highway 29 still have single-speed pumps and heaters that have lived outside for much longer. Both fail. The drive and the board fail differently than the motor.",
-        "We diagnose first. Pump diagnostics are $120 and heater diagnostics are $150, each with a $50 credit toward approved repairs. Danielle holds RAIL and is Installer of Record, which matters when the heater, light, or load center is the actual problem.",
+        "We diagnose first. Standard equipment diagnostics are $150, each with a $50 credit toward approved repairs. Danielle holds RAIL and is Installer of Record, which matters when the heater, light, or load center is the actual problem.",
         `${site.raicLicensed.inline}. Liberty Hill equipment appointments are often available the same week from Leander.`,
       ],
       typicalPools:
         "Variable-speed pumps, heaters, and automation on Santa Rita Ranch and Summerlyn; older single-speed pads on Highway 29 and downtown Liberty Hill lots.",
       highlights: [
         "Pump, heater, light, and automation repair in Liberty Hill",
-        "Pump diagnostic $120 and heater diagnostic $150 — $50 credit toward repairs",
+        "Equipment diagnostics $150 — $50 credit toward repairs",
         "Danielle, RAIL-certified Installer of Record, for the electrical side",
         "Longer equipment runs on Santa Rita Ranch and Summerlyn lots",
         "Same-week appointments often available",
@@ -377,7 +377,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does pool equipment diagnosis cost in Liberty Hill?",
           answer:
-            "A pump diagnostic is $120 and a heater diagnostic is $150. Each includes a $50 credit toward approved repairs. We identify the failed part before replacing the whole unit.",
+            "Standard equipment diagnostics are $150. Each includes a $50 credit toward approved repairs. We identify the failed part before replacing the whole unit.",
         },
         {
           question: "Do you work on heaters and automation in Santa Rita Ranch?",
@@ -510,7 +510,7 @@ export const extraCityServiceLocal: Record<
       title: "Pool equipment repair from Blackhawk's older pads to Falcon Pointe",
       paragraphs: [
         "A Blackhawk or Heatherwilde equipment pad has often had the same pump and heater since the 1990s. Those fail in July, when the pool is in daily use. Falcon Pointe, Springbrook, and Brookfield pads are more likely to have a variable-speed motor, a salt cell, or an automation board that faults while the wet end is fine.",
-        "We start with a diagnostic: $120 for pumps and $150 for heaters, each with a $50 credit toward approved repairs. Danielle is RAIL-certified Installer of Record for heaters, lights, and timeclocks.",
+        "We start with a diagnostic: $150 for pumps, heaters, automation, and other standard equipment, each with a $50 credit toward approved repairs. Danielle is RAIL-certified Installer of Record for heaters, lights, and timeclocks.",
         `${site.raicLicensed.inline}. Most Pflugerville equipment calls are scheduled within 3–5 business days.`,
       ],
       typicalPools:
@@ -518,7 +518,7 @@ export const extraCityServiceLocal: Record<
       highlights: [
         "Pump, filter, heater, light, and automation repair in Pflugerville",
         "Older Blackhawk pads and newer Falcon Pointe automation",
-        "Pump diagnostic $120 and heater diagnostic $150 — $50 credit toward repairs",
+        "Equipment diagnostics $150 — $50 credit toward repairs",
         "Danielle, RAIL-certified Installer of Record",
         "Most appointments within 3–5 business days",
         `${site.raicLicensed.inline}`,
@@ -527,7 +527,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does a pump diagnostic cost in Pflugerville?",
           answer:
-            "A pump diagnostic is $120 and a heater diagnostic is $150. Each includes a $50 credit if you approve the repair. We confirm what failed before we replace it.",
+            "Standard equipment diagnostics are $150. Each includes a $50 credit if you approve the repair. We confirm what failed before we replace it.",
         },
         {
           question: "Do you repair variable-speed pumps in Falcon Pointe?",
@@ -660,14 +660,14 @@ export const extraCityServiceLocal: Record<
       title: "Pool equipment repair in San Marcos, from older pads to Kissing Tree",
       paragraphs: [
         "Holland Hills, Sunset Acres, and Cottonwood Creek still run a lot of single-speed pumps and heaters that get used hard every summer. Kissing Tree and La Cima are more likely to have variable-speed pumps, salt chlorinators, and automation. The symptom sounds the same — the pool is down — and the failed part is not.",
-        "Pump diagnostics are $120 and heater diagnostics are $150, each with a $50 credit toward approved repairs. Danielle holds RAIL and is Installer of Record for heaters, lights, and timeclocks.",
+        "Standard equipment diagnostics are $150, each with a $50 credit toward approved repairs. Danielle holds RAIL and is Installer of Record for heaters, lights, and timeclocks.",
         `${site.raicLicensed.inline}. San Marcos is scheduled from our Leander shop. We confirm timing when you call.`,
       ],
       typicalPools:
         "Older pumps and heaters in Holland Hills and Sunset Acres; variable-speed pumps, salt systems, and automation in Kissing Tree and La Cima.",
       highlights: [
         "Pump, filter, heater, light, and automation repair in San Marcos",
-        "Pump diagnostic $120 and heater diagnostic $150 — $50 credit toward repairs",
+        "Equipment diagnostics $150 — $50 credit toward repairs",
         "Danielle, RAIL-certified Installer of Record",
         "Older Holland Hills pads and newer Kissing Tree and La Cima systems",
         "Scheduled from Leander — timing confirmed when you call",
@@ -677,7 +677,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does pool equipment diagnosis cost in San Marcos?",
           answer:
-            "A pump diagnostic is $120 and a heater diagnostic is $150. Each includes a $50 credit toward approved repairs. We identify the failure before we replace the equipment.",
+            "Standard equipment diagnostics are $150. Each includes a $50 credit toward approved repairs. We identify the failure before we replace the equipment.",
         },
         {
           question: "Do you repair pool heaters in San Marcos?",
@@ -810,14 +810,14 @@ export const extraCityServiceLocal: Record<
       title: "Chlorinators, heaters, and pumps on Dripping Springs pads",
       paragraphs: [
         "Belterra, Caliterra, and Headwaters pads commonly have salt systems, heaters, and variable-speed pumps. A lot of Dripping Springs homes are on private wells. That water is hard on salt cells and heat exchangers, which is why a chlorinator gets replaced while the pump still runs. Older 290-corridor pads are more often a single-speed pump and a gas heater that have simply aged out.",
-        "We have replaced chlorinators on Dripping Springs equipment pads. Pump diagnostics are $120 and heater diagnostics are $150, each with a $50 credit toward approved repairs. Danielle is Installer of Record for the licensed electrical work.",
+        "We have replaced chlorinators on Dripping Springs equipment pads. Standard equipment diagnostics are $150, each with a $50 credit toward approved repairs. Danielle is Installer of Record for the licensed electrical work.",
         `${site.raicLicensed.inline}. We schedule Dripping Springs from Leander and confirm timing when you call.`,
       ],
       typicalPools:
         "Salt systems, heaters, and variable-speed pumps in Belterra, Caliterra, and Headwaters; older single-speed pads along US 290 and in downtown Dripping Springs.",
       highlights: [
         "Chlorinator replacements on Dripping Springs pads",
-        "Pump diagnostic $120 and heater diagnostic $150 — $50 credit toward repairs",
+        "Equipment diagnostics $150 — $50 credit toward repairs",
         "Well water is common here — salt cells and heaters see it",
         "Danielle, RAIL-certified Installer of Record",
         "Belterra, Caliterra, Headwaters, and Highpointe",
@@ -827,7 +827,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does pool equipment diagnosis cost in Dripping Springs?",
           answer:
-            "A pump diagnostic is $120 and a heater diagnostic is $150. Each includes a $50 credit toward approved repairs. A chlorinator replacement is quoted from what is on the pad, not from a flat menu.",
+            "Standard equipment diagnostics are $150. Each includes a $50 credit toward approved repairs. A chlorinator replacement is quoted from what is on the pad, not from a flat menu.",
         },
         {
           question: "Do you replace saltwater chlorinators in Dripping Springs?",

@@ -62,7 +62,7 @@ export const ourPromise = [
   },
   {
     title: "Clear equipment diagnostics",
-    description: `${site.raicLicensed.inline}. ${site.railCertified.description} Pump diagnostics are $120 ($50 credit toward repairs). Heater diagnostics are $150 ($50 credit toward repairs).`,
+    description: `${site.raicLicensed.inline}. ${site.railCertified.description} Standard equipment diagnostics are $150, with a $50 credit toward approved repairs.`,
   },
   {
     title: "Free renovation consultations",
@@ -140,7 +140,7 @@ export const faqs: FAQItem[] = [
   },
   {
     question: "What does pool equipment diagnostic pricing look like?",
-    answer: `${pricing.equipment.pumpDiagnostic.summary}. ${pricing.equipment.heaterDiagnostic.summary}. The credit applies when you approve the recommended repair work.`,
+    answer: `${pricing.equipment.diagnosticsSummary} ${pricing.equipment.diagnosticsNote}`,
   },
   {
     question: "Do you offer free consultations?",

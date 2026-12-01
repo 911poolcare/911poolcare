@@ -1,11 +1,12 @@
 import { poolEquipment } from "@/content/equipment";
+import { equipmentSeo } from "@/content/equipment-seo";
 import { serviceHeroImages } from "@/content/hero-images";
 import { inspectionSeo } from "@/content/inspections";
 import { leakDetectionSeo } from "@/content/leak-detection";
 import { pricing } from "@/content/pricing";
 import { renovationSeo } from "@/content/renovations";
 import { primaryServiceSlugs } from "@/content/service-offering";
-import { site } from "@/content/site";
+import { formatGoogleReviewsLabel, site } from "@/content/site";
 
 export type Service = {
   slug: string;
@@ -51,21 +52,19 @@ export const services: Service[] = [
     description: poolEquipment.shortDescription,
     image: serviceHeroImages["pool-equipment-repair"].src,
     imageAlt: serviceHeroImages["pool-equipment-repair"].alt,
-    headline: "Pool equipment repair & replacement",
+    headline: equipmentSeo.hubHeadline,
     intro:
-      `Pumps, filters, heaters, automation, lights, and more — we diagnose, repair, and replace pool equipment for residential and commercial properties. ${site.raicLicensed.inline}. ${site.railCertified.inline}. Pump diagnostics are $120 and heater diagnostics are $150, each with a $50 credit toward repairs.`,
+      "Pool pump not running? Heater not heating? Automation system not responding? Our experienced technicians diagnose, repair and replace swimming pool equipment, helping you get your pool running again without unnecessary equipment replacements.",
     highlights: [
-      "Pump repair, diagnosis & replacement",
-      "Filter repair & replacement",
-      "Heater repair, diagnosis & replacement",
-      "Automation & control system troubleshooting",
-      "Pool light repair & replacement",
+      "Pump, heater, automation, filter, salt system, and lighting repair",
+      "Standard equipment diagnostics $150 with a $50 credit toward approved repairs",
+      "Honest repair-versus-replacement recommendations",
       site.raicLicensed.inline,
       site.railCertified.inline,
-      "Pump diagnostic: $120 ($50 credit toward repairs)",
-      "Heater diagnostic: $150 ($50 credit toward repairs)",
+      "Veteran-owned · licensed and insured",
+      formatGoogleReviewsLabel(),
     ],
-    metaDescription: poolEquipment.metaDescription,
+    metaDescription: equipmentSeo.hubMetaDescription,
   },
   {
     slug: "pool-renovations",

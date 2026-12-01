@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getAllCitySlugs, getCitiesForService } from "@/content/cities";
+import { equipmentSpecialtyPaths } from "@/content/equipment-seo";
 import { leakDetectionSlug } from "@/content/leak-detection";
 import { renovationSlug } from "@/content/renovations";
 import { getAllServiceSlugs } from "@/content/services";
@@ -98,9 +99,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  const equipmentSpecialtyPages = Object.values(equipmentSpecialtyPaths).map(
+    (path) => ({
+      url: `${base}${path}`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.88,
+    }),
+  );
+
   return [
     ...staticPages,
     ...servicePages,
+    ...equipmentSpecialtyPages,
     ...renovationCityPages,
     ...leakCityPages,
     ...otherCityServicePages,

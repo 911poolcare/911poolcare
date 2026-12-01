@@ -44,6 +44,10 @@ import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import {
+  equipmentSpecialtyPaths,
+  equipmentTrustSignals,
+} from "@/content/equipment-seo";
+import {
   getCityLeakDetectionFaqs,
   getCityLeakDetectionMeta,
   leakDetectionFaqs,
@@ -194,6 +198,21 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
           areaServed={city?.name}
         />
       ) : null}
+      {service.slug === "pool-equipment-repair" ? (
+        <ServiceJsonLd
+          name={
+            city
+              ? `Pool Equipment Repair & Replacement in ${city.name}, TX`
+              : "Professional Pool Equipment Repair & Replacement in Greater Austin"
+          }
+          serviceType="Pool equipment repair and replacement"
+          description={
+            city ? getCityServiceMetaDescription(service, city) : service.metaDescription
+          }
+          url={`${site.urls.site}${pagePath}`}
+          areaServed={city?.name}
+        />
+      ) : null}
       <section className="relative overflow-hidden bg-gradient-to-br from-brand-900 via-brand-800 to-brand-700 text-white">
         <Container className="relative grid items-center gap-10 py-14 lg:grid-cols-2 lg:py-20">
           <div>
@@ -250,7 +269,8 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
                     Call {site.phone}
                   </Button>
                 </>
-              ) : service.slug === "pool-leak-detection" ? (
+              ) : service.slug === "pool-leak-detection" ||
+                service.slug === "pool-equipment-repair" ? (
                 <>
                   <Button href={contactHref} variant="secondary" size="lg">
                     <MessageSquare className="h-5 w-5" aria-hidden />
@@ -274,6 +294,61 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
                 </>
               )}
             </div>
+            {service.slug === "pool-equipment-repair" ? (
+              <>
+                <ul className="mt-5 flex flex-wrap gap-2">
+                  {equipmentTrustSignals.map((signal) => {
+                    const href = "href" in signal ? signal.href : undefined;
+                    const external = "external" in signal ? signal.external : false;
+                    return (
+                      <li key={signal.label}>
+                        {href ? (
+                          <a
+                            href={href}
+                            target={external ? "_blank" : undefined}
+                            rel={external ? "noopener noreferrer" : undefined}
+                            className="inline-flex items-center rounded-full bg-white/15 px-3 py-1.5 text-xs font-medium text-white ring-1 ring-white/20 transition-colors hover:bg-white/25 sm:text-sm"
+                          >
+                            {signal.label}
+                          </a>
+                        ) : (
+                          <span className="inline-flex items-center rounded-full bg-white/15 px-3 py-1.5 text-xs font-medium text-white ring-1 ring-white/20 sm:text-sm">
+                            {signal.label}
+                          </span>
+                        )}
+                      </li>
+                    );
+                  })}
+                </ul>
+                <p className="mt-3 text-sm leading-relaxed text-brand-100">
+                  {pricing.equipment.diagnosticsSummary}
+                </p>
+                {!city ? (
+                  <p className="mt-4 text-sm leading-relaxed text-brand-100">
+                    <Link
+                      href={equipmentSpecialtyPaths.pump}
+                      className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white"
+                    >
+                      Pool pump repair
+                    </Link>
+                    {" · "}
+                    <Link
+                      href={equipmentSpecialtyPaths.heater}
+                      className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white"
+                    >
+                      Pool heater repair
+                    </Link>
+                    {" · "}
+                    <Link
+                      href={equipmentSpecialtyPaths.automation}
+                      className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white"
+                    >
+                      Pool automation repair
+                    </Link>
+                  </p>
+                ) : null}
+              </>
+            ) : null}
             {service.slug === "pool-leak-detection" ? (
               <>
                 <ul className="mt-5 flex flex-wrap gap-2">
@@ -334,7 +409,7 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
                   Pool leak detection in Pflugerville
                 </Link>
               </p>
-            ) : !city ? (
+            ) : !city && service.slug !== "pool-equipment-repair" ? (
               <p className="mt-4 text-sm leading-relaxed text-brand-100">
                 <Link
                   href={getCityServicePath(service.slug, "austin")}

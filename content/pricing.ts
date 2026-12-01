@@ -131,15 +131,38 @@ export const pricing = {
     ],
   },
   equipment: {
+    diagnosticFee: 150,
+    repairCredit: 50,
     pumpDiagnostic: {
-      fee: 120,
+      fee: 150,
       repairCredit: 50,
-      summary: "Pump diagnostic: $120 — includes a $50 credit toward repairs",
+      summary:
+        "Pool pump diagnostic: $150 — if you proceed with the recommended repair, a $50 credit applies toward the repair cost",
     },
     heaterDiagnostic: {
       fee: 150,
       repairCredit: 50,
-      summary: "Heater diagnostic: $150 — includes a $50 credit toward repairs",
+      summary:
+        "Pool heater diagnostic: $150 — if you proceed with the recommended repair, a $50 credit applies toward the repair cost",
+    },
+    automationDiagnostic: {
+      fee: 150,
+      repairCredit: 50,
+      summary:
+        "Pool automation diagnostic: $150 — if you proceed with the recommended repair, a $50 credit applies toward the repair cost",
+    },
+    diagnosticsHeading: "Professional Equipment Diagnostics — $150",
+    diagnosticsSummary:
+      "Our technicians will diagnose your equipment issue, explain their findings and recommend appropriate repair or replacement options. If you proceed with the recommended repair, a $50 credit will be applied toward your repair cost.",
+    diagnosticsNote:
+      "Parts, materials, and subsequent repairs are quoted separately. The $50 credit applies toward approved repair work — it is not a refund or discount on the diagnostic itself. A general service call is separate from a specialized equipment diagnostic.",
+    generalServiceCall: {
+      firstHour: 150,
+      additionalHalfHour: 75,
+      heading: "General Service Calls — $150",
+      summary:
+        "General service calls include the first hour of service. Additional labor is billed at $75 per half hour. Parts and materials are additional where applicable.",
+      note: "A general service call does not automatically include a specialized pump, heater, or automation diagnostic.",
     },
   },
   inspection: {
@@ -166,6 +189,9 @@ export function getServiceCtaLabel(serviceSlug: string): string {
   if (serviceSlug === "pool-leak-detection") {
     return "Schedule Leak Detection";
   }
+  if (serviceSlug === "pool-equipment-repair") {
+    return "Schedule Equipment Repair";
+  }
   return "Request Service";
 }
 
@@ -179,7 +205,7 @@ export function getServiceSchedulingNote(serviceSlug: string, cityName?: string)
   }
 
   if (serviceSlug === "pool-equipment-repair") {
-    return `We serve homeowners ${area}. Pump diagnostics are $${pricing.equipment.pumpDiagnostic.fee} and heater diagnostics are $${pricing.equipment.heaterDiagnostic.fee} — each includes a $${pricing.equipment.pumpDiagnostic.repairCredit} credit toward repairs when you approve the work.`;
+    return `We serve homeowners ${area}. Standard equipment diagnostics are $${pricing.equipment.diagnosticFee}, with a $${pricing.equipment.repairCredit} credit toward approved repairs.`;
   }
 
   if (serviceSlug === "pool-leak-detection") {

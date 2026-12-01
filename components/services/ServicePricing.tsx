@@ -107,7 +107,7 @@ export function ServicePricing({ serviceSlug }: ServicePricingProps) {
 
   if (serviceSlug === "pool-equipment-repair") {
     return (
-      <div className="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-6">
+      <div className="mt-8 rounded-2xl border border-brand-200 bg-brand-50 p-6">
         <h3 className="text-lg font-semibold text-slate-900">Equipment we repair</h3>
         <ul className="mt-4 flex flex-wrap gap-2">
           {poolEquipment.items.map((item) => (
@@ -119,17 +119,43 @@ export function ServicePricing({ serviceSlug }: ServicePricingProps) {
             </li>
           ))}
         </ul>
-        <h3 className="mt-6 text-lg font-semibold text-slate-900">Diagnostic pricing</h3>
 
-        <ul className="mt-4 space-y-3 text-sm text-slate-700">
-          <li>{pricing.equipment.pumpDiagnostic.summary}</li>
-          <li>{pricing.equipment.heaterDiagnostic.summary}</li>
-        </ul>
+        <div className="mt-6 rounded-xl border border-brand-200 bg-white p-5">
+          <h4 className="font-semibold text-slate-900">
+            {pricing.equipment.diagnosticsHeading}
+          </h4>
+          <p className="mt-2 text-sm leading-relaxed text-slate-700">
+            {pricing.equipment.diagnosticsSummary}
+          </p>
+          <ul className="mt-4 space-y-2 text-sm text-slate-700">
+            <li>{pricing.equipment.pumpDiagnostic.summary}</li>
+            <li>{pricing.equipment.heaterDiagnostic.summary}</li>
+            <li>{pricing.equipment.automationDiagnostic.summary}</li>
+            <li>
+              Other standard pool equipment diagnostics: $
+              {pricing.equipment.diagnosticFee} with a $
+              {pricing.equipment.repairCredit} repair credit
+            </li>
+          </ul>
+          <p className="mt-3 text-xs leading-relaxed text-slate-500">
+            {pricing.equipment.diagnosticsNote}
+          </p>
+        </div>
+
+        <div className="mt-5 rounded-xl border border-brand-200 bg-white p-5">
+          <h4 className="font-semibold text-slate-900">
+            {pricing.equipment.generalServiceCall.heading}
+          </h4>
+          <p className="mt-2 text-sm leading-relaxed text-slate-700">
+            {pricing.equipment.generalServiceCall.summary}
+          </p>
+          <p className="mt-3 text-xs leading-relaxed text-slate-500">
+            {pricing.equipment.generalServiceCall.note}
+          </p>
+        </div>
 
         <p className="mt-4 text-xs text-slate-500">
-          {site.raicLicensed.description} {site.railCertified.description} Diagnostic
-          fees apply to pump and heater troubleshooting. Repair credits are applied when
-          you approve the recommended repair work.
+          {site.raicLicensed.description} {site.railCertified.description}
         </p>
       </div>
     );
