@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import dynamic from "next/dynamic";
 import { CheckCircle2, Phone, MessageSquare } from "lucide-react";
-import { getServiceCtaLabel, getServiceSchedulingNote } from "@/content/pricing";
+import { getServiceCtaLabel, getServiceSchedulingNote, pricing } from "@/content/pricing";
 import type { City } from "@/content/cities";
 import { cityOffersService, getCitiesForService } from "@/content/cities";
 import { getCityHub } from "@/content/city-hubs";
@@ -47,6 +47,7 @@ import {
   getCityLeakDetectionFaqs,
   getCityLeakDetectionMeta,
   leakDetectionFaqs,
+  leakDetectionTrustSignals,
 } from "@/content/leak-detection";
 
 const PhotoGallery = dynamic(() =>
@@ -138,7 +139,7 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
     service.slug === "pool-leak-detection"
       ? city
         ? `On the job — ${city.name}`
-        : "Leak detection / repair in the field"
+        : "Leak detection & repair in the field"
       : service.slug === "pool-equipment-repair"
         ? city
           ? `Equipment work — ${city.name}`
@@ -165,8 +166,12 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
       {leakFaqs ? <FaqJsonLd items={leakFaqs} /> : null}
       {service.slug === "pool-leak-detection" ? (
         <ServiceJsonLd
-          name={city ? `Pool leak detection / repair in ${city.name}, TX` : "Pool leak detection / repair across Central Texas"}
-          serviceType="Pool leak detection / repair"
+          name={
+            city
+              ? `Pool Leak Detection & Repair in ${city.name}, TX`
+              : "Professional Pool Leak Detection & Repair in Greater Austin"
+          }
+          serviceType="Pool leak detection and repair"
           description={
             city ? getCityLeakDetectionMeta(city.slug, city.name) : service.metaDescription
           }
@@ -219,16 +224,6 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
               {headline}
             </h1>
             <p className="mt-5 text-lg leading-relaxed text-brand-100">{intro}</p>
-            {!city ? (
-              <p className="mt-4 text-sm leading-relaxed text-brand-100">
-                <Link
-                  href={getCityServicePath(service.slug, "austin")}
-                  className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white"
-                >
-                  {service.title} in Austin →
-                </Link>
-              </p>
-            ) : null}
             {service.slug === "pool-inspections" ? (
               <p className="mt-4 text-lg leading-relaxed text-brand-100">
                 {inspectionSeo.subIntro}
@@ -255,6 +250,17 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
                     Call {site.phone}
                   </Button>
                 </>
+              ) : service.slug === "pool-leak-detection" ? (
+                <>
+                  <Button href={contactHref} variant="secondary" size="lg">
+                    <MessageSquare className="h-5 w-5" aria-hidden />
+                    {ctaLabel}
+                  </Button>
+                  <Button href={site.phoneHref} variant="outline" size="lg">
+                    <Phone className="h-5 w-5" aria-hidden />
+                    Call {site.phone}
+                  </Button>
+                </>
               ) : (
                 <>
                   <Button href={site.phoneHref} variant="secondary" size="lg">
@@ -268,6 +274,76 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
                 </>
               )}
             </div>
+            {service.slug === "pool-leak-detection" ? (
+              <>
+                <ul className="mt-5 flex flex-wrap gap-2">
+                  {leakDetectionTrustSignals.map((signal) => {
+                    const href = "href" in signal ? signal.href : undefined;
+                    const external = "external" in signal ? signal.external : false;
+                    return (
+                      <li key={signal.label}>
+                        {href ? (
+                          <a
+                            href={href}
+                            target={external ? "_blank" : undefined}
+                            rel={external ? "noopener noreferrer" : undefined}
+                            className="inline-flex items-center rounded-full bg-white/15 px-3 py-1.5 text-xs font-medium text-white ring-1 ring-white/20 transition-colors hover:bg-white/25 sm:text-sm"
+                          >
+                            {signal.label}
+                          </a>
+                        ) : (
+                          <span className="inline-flex items-center rounded-full bg-white/15 px-3 py-1.5 text-xs font-medium text-white ring-1 ring-white/20 sm:text-sm">
+                            {signal.label}
+                          </span>
+                        )}
+                      </li>
+                    );
+                  })}
+                </ul>
+                <p className="mt-3 text-sm leading-relaxed text-brand-100">
+                  {pricing.leakDetection.residentialGuaranteeSummary}{" "}
+                  <a
+                    href="#leak-guarantee"
+                    className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white"
+                  >
+                    Full guarantee terms
+                  </a>
+                </p>
+              </>
+            ) : null}
+            {!city && service.slug === "pool-leak-detection" ? (
+              <p className="mt-4 text-sm leading-relaxed text-brand-100">
+                <Link
+                  href={getCityServicePath(service.slug, "austin")}
+                  className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white"
+                >
+                  Pool leak detection in Austin
+                </Link>
+                {" · "}
+                <Link
+                  href={getCityServicePath(service.slug, "cedar-park")}
+                  className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white"
+                >
+                  Pool leak detection in Cedar Park
+                </Link>
+                {" · "}
+                <Link
+                  href={getCityServicePath(service.slug, "pflugerville")}
+                  className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white"
+                >
+                  Pool leak detection in Pflugerville
+                </Link>
+              </p>
+            ) : !city ? (
+              <p className="mt-4 text-sm leading-relaxed text-brand-100">
+                <Link
+                  href={getCityServicePath(service.slug, "austin")}
+                  className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white"
+                >
+                  {service.title} in Austin →
+                </Link>
+              </p>
+            ) : null}
           </div>
 
           <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-white/15 shadow-2xl">
@@ -341,7 +417,26 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
                   href={getCityServicePath("pool-leak-detection", city.slug)}
                   className="font-semibold text-brand-700 hover:text-brand-800"
                 >
-                  Pool leak detection / repair in {city.name} →
+                  Pool leak detection & repair in {city.name} →
+                </Link>
+              </p>
+            ) : null}
+            {city && service.slug === "pool-leak-detection" ? (
+              <p className="mt-4 text-slate-600 leading-relaxed">
+                Not sure if it is a leak?{" "}
+                <Link
+                  href="/resources/pool-leak-or-evaporation"
+                  className="font-semibold text-brand-700 hover:text-brand-800"
+                >
+                  Leak or evaporation guide →
+                </Link>
+                {" · "}
+                Planning a resurface after the repair?{" "}
+                <Link
+                  href={getCityServicePath("pool-renovations", city.slug)}
+                  className="font-semibold text-brand-700 hover:text-brand-800"
+                >
+                  Pool renovations in {city.name} →
                 </Link>
               </p>
             ) : null}

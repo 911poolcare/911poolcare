@@ -41,7 +41,7 @@ export function getLlmsTxt(): string {
 
   return `# ${site.name}
 
-> ${site.legalName} is a veteran-owned pool leak detection / repair, equipment repair, renovation, and inspection company based in ${site.address.city}, ${site.address.state}. We serve residential, commercial, and HOA pools across Central Texas. We do not offer weekly pool cleaning.
+> ${site.legalName} is a veteran-owned pool leak detection & repair, equipment repair, renovation, and inspection company based in ${site.address.city}, ${site.address.state}. We serve residential, commercial, and HOA pools across Central Texas. We do not offer weekly pool cleaning.
 
 ${site.name} is a specialty contractor — leak detection technicians, pool repair experts, and renovation specialists — not a route cleaning company. ${leakDetectionCertification.description}
 
@@ -70,10 +70,11 @@ ${citeLines}
 
 ## Pricing facts
 
-- Residential leak detection starts at $${pricing.leakDetection.poolOnlySinglePump} (pool only, single pump)
-- Pool and spa, single pump: $${pricing.leakDetection.poolAndSpaSinglePump}
-- Residential leak-detection guarantee: if we cannot locate a leak after on-site testing on a pool losing more than ${pricing.leakDetection.waterLossThresholdInches} inch per day, the customer pays only the $${pricing.leakDetection.downPayment} down payment
-- Cold water dive during leak detection: +$${pricing.leakDetection.coldWaterDiveFee} when water is 55–70°F, measured on site. Above 70°F the charge does not apply. Below 55°F we cannot dive and reschedule the dive until the water warms up
+- Residential leak detection: $${pricing.leakDetection.poolOnlySinglePump} swimming pool only or spa only; $${pricing.leakDetection.poolAndSpaSinglePump} swimming pool and spa combination
+- Additional leak detection charges: +$${pricing.leakDetection.additionalPump} each additional pump; +$${pricing.leakDetection.infinityEdgeCatchBasin} each catch basin; +$${pricing.leakDetection.inFloorCleaning.base} in-floor cleaning (up to ${pricing.leakDetection.inFloorCleaning.headsIncluded} heads) then $${pricing.leakDetection.inFloorCleaning.perAdditionalHead} per extra head; +$${pricing.leakDetection.coldWaterDiveFee} cold water dive when required
+- Our Leak Detection Guarantee: if a qualifying residential pool is losing more than ${pricing.leakDetection.waterLossThresholdInches} inch per day and we cannot locate the leak, the customer pays only the $${pricing.leakDetection.downPayment} service call fee; pools losing ${pricing.leakDetection.waterLossThresholdInches} inch per day or less are charged the full detection fee even if a leak is not found
+- Warranties: ${pricing.leakDetection.detectionWarrantyDays}-day leak detection warranty; ${pricing.leakDetection.undergroundRepairWarrantyYears}-year workmanship warranty on underground swimming pool plumbing repairs; warranties are not active while invoices are past due
+- Cold water diving: +$${pricing.leakDetection.coldWaterDiveFee} only when underwater diving is required and water is 55–70°F; no dive surcharge above 70°F; no underwater diving below 55°F
 - Pump diagnostic: $${pricing.equipment.pumpDiagnostic.fee} ($${pricing.equipment.pumpDiagnostic.repairCredit} credit toward repairs)
 - Heater diagnostic: $${pricing.equipment.heaterDiagnostic.fee} ($${pricing.equipment.heaterDiagnostic.repairCredit} credit toward repairs)
 - Certified pool inspection: $${pricing.inspection.baseFee} for the pool, plus $${pricing.inspection.additionalBodyOfWater} for each additional body of water such as a spa or catch basin (exclusions apply)

@@ -8,24 +8,120 @@ import { site } from "@/content/site";
 export const leakDetectionSlug = "pool-leak-detection" as const;
 
 export const leakDetectionSeo = {
-  title: "Pool Leak Detection / Repair | Central Texas",
-  titleTemplate: (city: string) => `Pool Leak Detection / Repair ${city} TX`,
-  hubHeadline: "Pool leak detection / repair across Central Texas",
-  cityHeadline: (city: string) => `Pool leak detection / repair in ${city}, TX`,
+  /** Absolute document title — bypasses the global "%s | 911 Pool Care" template */
+  titleAbsolute: "Pool Leak Detection & Repair in Greater Austin | 911 Pool Care",
+  title: "Pool Leak Detection & Repair in Greater Austin",
+  titleTemplate: (city: string) => `Pool Leak Detection & Repair in ${city}, TX`,
+  hubHeadline: "Professional Pool Leak Detection & Repair in Greater Austin",
+  cityHeadline: (city: string) => `Pool Leak Detection & Repair in ${city}, TX`,
+  hubMetaDescription:
+    "Pool losing water? Certified pool leak detection and repair across Greater Austin. Transparent pricing, advanced diagnostics and trusted local technicians.",
+  ctaLabel: "Schedule Leak Detection",
   keywords: [
-    "pool leak detection / repair Austin",
-    "pool leak detection / repair Austin TX",
-    "swimming pool leak detection / repair",
+    "pool leak detection and repair Austin",
+    "pool leak detection Austin TX",
+    "swimming pool leak detection and repair",
+    "swimming pool leak repair",
     "pool leak detection Austin",
-    "pool plumbing leak detection / repair",
+    "pool plumbing leak detection",
+    "pool leak repair Greater Austin",
   ],
 } as const;
+
+/** Customer-facing 5-step process for leak service pages */
+export const leakDetectionServiceProcess = [
+  {
+    step: "1",
+    title: "Verify water loss",
+    description:
+      "We review the reported water loss, pool conditions, and available information to help determine whether the pool is experiencing abnormal water loss.",
+  },
+  {
+    step: "2",
+    title: "Isolate potential leak sources",
+    description:
+      "We evaluate applicable pool plumbing, equipment, fittings, and structural components to identify potential leak sources.",
+  },
+  {
+    step: "3",
+    title: "Locate the leak",
+    description:
+      "We use appropriate diagnostic methods and specialized equipment — including Leaktronics and Anderson systems — to identify and locate leaks.",
+  },
+  {
+    step: "4",
+    title: "Explain findings and repair options",
+    description:
+      "We communicate our findings and provide repair recommendations and pricing where applicable — before authorized work begins.",
+  },
+  {
+    step: "5",
+    title: "Complete approved repairs",
+    description:
+      "We perform authorized repairs and verify the repaired leak as appropriate for the type of repair completed.",
+  },
+] as const;
+
+export const leakDetectionSymptoms = {
+  title: "Is Your Swimming Pool Leaking?",
+  intro:
+    "These symptoms can indicate a swimming pool leak — or another system issue. They do not by themselves prove a leak exists. Heat, wind, and splash-out can look like a leak until someone measures the loss.",
+  items: [
+    "Losing more water than normal — often more than about ½ inch per day",
+    "Frequently running automatic fill systems",
+    "Increased water loss while the pool pump is operating",
+    "Water loss while the pool equipment is turned off",
+    "Unexplained wet areas around the pool or equipment pad",
+    "Air bubbles entering the pool through return fittings",
+    "An attached spa losing water when the equipment shuts off",
+    "Visible cracks in the pool surface or around fittings",
+    "Unexpected increases in water bills",
+  ],
+  closing:
+    "If excessive water loss or other symptoms persist, contact 911 Pool Care for a professional water-loss check — not another week of refilling and guessing.",
+  evaporationHref: "/resources/pool-leak-or-evaporation",
+  evaporationLabel: "Learn whether your pool is leaking or experiencing evaporation",
+} as const;
+
+export const leakDetectionTrustSignals = [
+  {
+    label: "Texas TDLR RAIC #1545",
+    href: site.raicLicensed.verifyUrl,
+    external: true,
+  },
+  {
+    label: "Leaktronics leak detection certification",
+  },
+  {
+    label: "RAIL-certified technician",
+  },
+  {
+    label: "Veteran-owned and operated",
+  },
+  {
+    label: "Locally owned and operated",
+  },
+  {
+    label: "Licensed & insured",
+  },
+  {
+    label: `${site.google.rating}★ Google · ${site.google.reviewCountLabel} reviews`,
+    href: site.google.mapsUrl,
+    external: true,
+  },
+  {
+    label: "Our Leak Detection Guarantee",
+  },
+  {
+    label: "90-day leak detection warranty · 1-year underground repair warranty",
+  },
+] as const;
 
 export const leakRepairTypes = [
   {
     title: "Plumbing & underground line repair",
     description:
-      "We repair leaking suction, return, and spa lines under decks, rock, and landscaping. Electronic locating marks the exact spot so we open the right place — not the whole yard.",
+      "We repair leaking suction, return, and spa lines under decks, rock, and landscaping. Electronic locating marks the exact spot so we open the right place — not the whole yard. Underground plumbing repairs include a 1-year workmanship warranty.",
   },
   {
     title: "Pool shell & crack repair",
@@ -38,7 +134,7 @@ export const leakRepairTypes = [
       "Skimmers, returns, lights, and wall fittings are common leak points. We confirm them with dye testing, then repair or replace the fitting so the pool holds water again.",
   },
   {
-    title: "Equipment pad leak detection / repair",
+    title: "Equipment pad leak detection & repair",
     description:
       "Pumps, filters, valves, and heater connections leak at the pad too. We isolate equipment leaks from underground plumbing so you are not paying to dig when the fix is above ground.",
   },
@@ -90,14 +186,13 @@ export const leakDetectionTools = [
 ] as const;
 
 export const leakDetectionProcessIntro =
-  "We provide dye testing and pressure testing to locate all sources of leaks in a pool. We also use pipe cameras, listening devices in the pool and outside the pool, and locating devices to find leaks no matter where they are. Both Leaktronics and Anderson leak detection systems help us pinpoint the leak — then we complete the pool leak detection / repair.";
-
+  "We provide dye testing and pressure testing to locate all sources of leaks in a pool. We also use pipe cameras, listening devices in the pool and outside the pool, and locating devices to find leaks no matter where they are. Both Leaktronics and Anderson leak detection systems help us pinpoint the leak — then we complete the pool leak detection and repair.";
 
 export const leakDetectionFaqs = [
   {
-    question: "Do you offer pool leak detection / repair in Austin?",
+    question: "Do you offer pool leak detection and repair in Austin?",
     answer:
-      "Yes. Pool leak detection / repair in Austin and Central Texas is a core specialty — we locate the leak with Leaktronics and Anderson systems, then complete the repair. That includes plumbing leaks under decks, shell and crack leaks, skimmer and fitting leaks, and equipment-pad leaks. Many repairs happen the same visit once the source is confirmed.",
+      "Yes. Pool leak detection and repair in Austin and Greater Austin is a core specialty — we locate the leak with Leaktronics and Anderson systems, then complete the repair. That includes plumbing leaks under decks, shell and crack leaks, skimmer and fitting leaks, and equipment-pad leaks. Many repairs happen the same visit once the source is confirmed.",
   },
   {
     question: "How do you find and repair pool leaks?",
@@ -108,12 +203,16 @@ export const leakDetectionFaqs = [
     answer: `${pricing.leakDetection.faqAnswer} ${pricing.leakDetection.includedNote}`,
   },
   {
-    question: "How much does pool leak detection / repair cost?",
+    question: "How much does pool leak detection and repair cost?",
     answer: pricing.leakDetection.repairNote,
   },
   {
     question: "What if you can't find the leak?",
     answer: pricing.leakDetection.guaranteeFaqAnswer,
+  },
+  {
+    question: "Do you warranty underground plumbing repairs?",
+    answer: pricing.leakDetection.undergroundRepairWarrantyFaqAnswer,
   },
   {
     question: "How do I know if my pool is leaking or just evaporating?",
@@ -123,12 +222,16 @@ export const leakDetectionFaqs = [
     question: "What if the water is cold?",
     answer: pricing.leakDetection.coldWaterDiveNote,
   },
+  {
+    question: "What warranties do you offer on leak detection and repair?",
+    answer: pricing.leakDetection.warrantiesSummary,
+  },
 ] as const;
 
 /** City-specific opening copy for local leak detection pages */
 export const cityLeakDetectionIntros: Record<string, string> = {
   austin:
-    "Need pool leak detection / repair in Austin? Summer heat hides water loss until the bill spikes. From Northwest Hills and Circle C to Steiner Ranch and Mueller, we find leaks in the shell, plumbing, and equipment — then complete the pool leak detection / repair so you stop wasting water and avoid structural damage.",
+    "Need pool leak detection and repair in Austin? Summer heat hides water loss until the bill spikes. From Northwest Hills and Circle C to Steiner Ranch and Mueller, we find leaks in the shell, plumbing, and equipment — then complete the repair so you stop wasting water and avoid structural damage.",
   georgetown:
     "Georgetown's growth means more pools — and more leaks. In Sun City, Wolf Ranch, and established neighborhoods throughout Georgetown, we find the source and fix it before a small leak becomes deck damage or a high water bill.",
   leander:
@@ -136,7 +239,7 @@ export const cityLeakDetectionIntros: Record<string, string> = {
   "cedar-park":
     "Cedar Park pools see heavy summer use — and shifting soil can stress underground plumbing. From Avery Ranch to Buttercup Creek, we use Leaktronics-certified detection to find leaks under decks and in equipment lines without unnecessary digging.",
   "round-rock":
-    "Round Rock homeowners call us when autofill runs constantly or the pool won't hold water. We serve Teravista, Forest Creek, Behren's Ranch, and neighborhoods across Round Rock with electronic detection and lasting leak detection / repair.",
+    "Round Rock homeowners call us when autofill runs constantly or the pool won't hold water. We serve Teravista, Forest Creek, Behren's Ranch, and neighborhoods across Round Rock with electronic detection and lasting leak detection and repair.",
   pflugerville:
     "Pflugerville pools — especially older backyard systems in Blackhawk, Avalon, and established subdivisions — develop plumbing and shell leaks over time. We verify water loss on site, locate the source, and quote a clear repair.",
   "liberty-hill":
@@ -162,35 +265,35 @@ export const cityLeakDetectionIntros: Record<string, string> = {
 /** Keyword-rich meta descriptions per city */
 export const cityLeakDetectionMeta: Record<string, string> = {
   austin:
-    "Pool leak detection / repair in Austin, TX — find and fix shell, plumbing, and equipment leaks. Dye testing, pressure testing, Leaktronics & Anderson. Call 512-947-2023.",
+    "Pool losing water in Austin? Certified pool leak detection and repair for shell, plumbing, and equipment leaks. Transparent pricing, Leaktronics & Anderson diagnostics. Call 512-947-2023.",
   georgetown:
-    "Pool leak detection / repair in Georgetown, TX. Find hidden plumbing & shell leaks fast. Licensed & insured. Call 512-947-2023.",
+    "Pool leak detection and repair in Georgetown, TX. Find hidden plumbing and shell leaks fast. Licensed and insured. Call 512-947-2023.",
   leander:
-    "Pool leak detection / repair in Leander, TX. Local Leaktronics-certified team. Same-week scheduling when available. Call 512-947-2023.",
+    "Pool leak detection and repair in Leander, TX. Local Leaktronics-certified team. Same-week scheduling when available. Call 512-947-2023.",
   "cedar-park":
-    "Pool leak detection / repair in Cedar Park, TX. Stop water loss under decks & in plumbing. Leakalyzer verified. Call 512-947-2023.",
+    "Pool leak detection and repair in Cedar Park, TX. Stop water loss under decks and in plumbing. Leakalyzer verified. Avery Ranch to Buttercup Creek. Call 512-947-2023.",
   "round-rock":
-    "Pool leak detection / repair in Round Rock, TX. Electronic locating & lasting repairs. Residential & commercial. Call 512-947-2023.",
+    "Pool leak detection and repair in Round Rock, TX. Electronic locating and lasting repairs. Residential and commercial. Call 512-947-2023.",
   pflugerville:
-    "Pool leak detection / repair in Pflugerville, TX. Leaktronics gear, clear pricing from $650. Down-payment guarantee. Call 512-947-2023.",
+    "Pool leak detection and repair in Pflugerville, TX. Overnight water loss and autofill issues diagnosed with Leaktronics gear. Clear pricing from $650. Call 512-947-2023.",
   "liberty-hill":
-    "Pool leak detection / repair in Liberty Hill, TX. Shell, plumbing & equipment leaks located & fixed. Call 512-947-2023.",
+    "Pool leak detection and repair in Liberty Hill, TX. Shell, plumbing, and equipment leaks located and fixed. Call 512-947-2023.",
   "san-marcos":
-    "Pool leak detection / repair in San Marcos, TX. Certified detection & professional repairs. Call 512-947-2023.",
+    "Pool leak detection and repair in San Marcos, TX. Certified detection and professional repairs. Call 512-947-2023.",
   manor:
-    "Pool leak detection / repair in Manor, TX. Underground plumbing leaks located with listening gear. Call 512-947-2023.",
+    "Pool leak detection and repair in Manor, TX. Underground plumbing leaks located with listening gear. Call 512-947-2023.",
   jonestown:
-    "Pool leak detection / repair in Jonestown, TX. Lake Travis area leaks found & repaired. Call 512-947-2023.",
+    "Pool leak detection and repair in Jonestown, TX. Lake Travis area leaks found and repaired. Call 512-947-2023.",
   "lago-vista":
-    "Pool leak detection / repair in Lago Vista, TX. Hillside & lake-country pools. Leaktronics certified. Call 512-947-2023.",
+    "Pool leak detection and repair in Lago Vista, TX. Hillside and lake-country pools. Leaktronics certified. Call 512-947-2023.",
   spicewood:
-    "Pool leak detection / repair in Spicewood, TX. Rock, deck & plumbing leaks located accurately. Call 512-947-2023.",
+    "Pool leak detection and repair in Spicewood, TX. Rock, deck, and plumbing leaks located accurately. Call 512-947-2023.",
   lakeway:
-    "Pool leak detection / repair in Lakeway, TX. Spas, equipment & plumbing leaks. Licensed & insured. Call 512-947-2023.",
+    "Pool leak detection and repair in Lakeway, TX. Spas, equipment, and plumbing leaks. Licensed and insured. Call 512-947-2023.",
   westlake:
-    "Pool leak detection / repair in Westlake, TX. Complex pools & spas — electronic detection. Call 512-947-2023.",
+    "Pool leak detection and repair in Westlake, TX. Complex pools and spas — electronic detection. Call 512-947-2023.",
   "dripping-springs":
-    "Pool leak detection / repair in Dripping Springs, TX. Hill Country pools — verify, locate & repair. Call 512-947-2023.",
+    "Pool leak detection and repair in Dripping Springs, TX. Hill Country pools — verify, locate, and repair. Call 512-947-2023.",
 };
 
 type LeakFaq = { question: string; answer: string };
@@ -222,8 +325,8 @@ function buildDefaultLeakFaqs(cityName: string, localNote?: string): LeakFaq[] {
 
   return [
     {
-      question: `Do you offer pool leak detection / repair in ${cityName}?`,
-      answer: `Yes — pool leak detection / repair in ${cityName} is a core service. After we locate the leak, we quote the repair based on access, depth, and whether the line is under decking or landscaping. Many jobs are completed the same visit once the source is confirmed.`,
+      question: `Do you offer pool leak detection and repair in ${cityName}?`,
+      answer: `Yes — pool leak detection and repair in ${cityName} is a core service. After we locate the leak, we quote the repair based on access, depth, and whether the line is under decking or landscaping. Many jobs are completed the same visit once the source is confirmed.`,
     },
     {
       question: `How do you find pool leaks in ${cityName}?`,
@@ -234,7 +337,7 @@ function buildDefaultLeakFaqs(cityName: string, localNote?: string): LeakFaq[] {
       answer: `${pricing.leakDetection.faqAnswer} We serve ${cityName} and nearby communities from our Leander base.`,
     },
     {
-      question: `How much does pool leak detection / repair cost in ${cityName}?`,
+      question: `How much does pool leak detection and repair cost in ${cityName}?`,
       answer: `${pricing.leakDetection.repairNote} We serve ${cityName} and nearby communities from our Leander base.`,
     },
     {
@@ -256,13 +359,13 @@ export function getCityLeakDetectionIntro(citySlug: string, cityName: string): s
   if (intro) {
     return `${intro} ${site.name} serves homeowners and realtors throughout ${cityName} and surrounding communities.`;
   }
-  return `Homeowners and realtors in ${cityName} trust ${site.name} for professional pool leak detection / repair. ${leakDetectionProcessIntro}`;
+  return `Homeowners and realtors in ${cityName} trust ${site.name} for professional pool leak detection and repair. ${leakDetectionProcessIntro}`;
 }
 
 export function getCityLeakDetectionMeta(citySlug: string, cityName: string): string {
   return (
     cityLeakDetectionMeta[citySlug] ??
-    `Pool leak detection / repair in ${cityName}, TX. Dye testing, pressure testing, Leaktronics & Anderson systems. Licensed & insured. Call ${site.phone}.`
+    `Pool leak detection and repair in ${cityName}, TX. Dye testing, pressure testing, Leaktronics & Anderson systems. Licensed and insured. Call ${site.phone}.`
   );
 }
 

@@ -88,14 +88,14 @@ export function PriorityMarkets() {
             href={getCityServicePath("pool-leak-detection", "georgetown")}
             className="font-medium text-brand-700 hover:text-brand-800"
           >
-            Leak Detection / Repair Georgetown
+            Leak Detection & Repair Georgetown
           </Link>
           {" · "}
           <Link
             href={getCityServicePath("pool-leak-detection", "round-rock")}
             className="font-medium text-brand-700 hover:text-brand-800"
           >
-            Leak Detection / Repair Round Rock
+            Leak Detection & Repair Round Rock
           </Link>
         </p>
       </Container>

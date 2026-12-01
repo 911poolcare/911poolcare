@@ -63,7 +63,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
         {
           question: "How much does pool leak detection cost in Austin?",
           answer:
-            "Residential leak detection starts at $650 for a basic pool with a single pump. Pool and spa with a single pump is $750. In-floor cleaning systems and extra pumps add to the quote. For residential pools losing more than ½ inch per day, if we cannot locate the leak after on-site testing you pay only the $120 down payment — not the full detection fee.",
+            "Residential leak detection is $650 for a swimming pool only or spa only, and $750 for a swimming pool and spa combination. In-floor cleaning systems and extra pumps add to the quote. For residential pools losing more than ½ inch per day, if we cannot locate the leak after on-site testing you will only be responsible for our $120 service call fee, provided the applicable leak detection requirements and conditions have been met.",
         },
       ],
     },
@@ -183,7 +183,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
     "pool-leak-detection": {
       heroIntro:
         "Georgetown leaks split along the same line as the city: Sun City and established neighborhoods with 15–25-year-old plumbing, and newer Wolf Ranch and infill pools with construction and fitting leaks. We locate the source with Leaktronics and Anderson systems, then complete the repair before a small loss becomes deck damage or a high water bill.",
-      title: "Pool leak detection / repair in Sun City, Wolf Ranch, and established Georgetown",
+      title: "Pool leak detection and repair in Sun City, Wolf Ranch, and established Georgetown",
       paragraphs: [
         "Sun City Georgetown is a leak-detection market of its own. Many of those community and backyard pools were built in the late 1990s and 2000s with original underground lines, skimmers, and equipment pads that are now at the age when fittings fail and PVC joints give up. Retirees notice water loss quickly because a lot of those pools run most of the year, not just June through August.",
         "Wolf Ranch, Berry Creek, Serenada, and Old Town look different. Newer production pools leak at spa valves, poorly bedded lines, and fittings. Older Georgetown Village and Berry Creek gunite more often shows shell and skimmer leaks after years of Williamson County clay movement. We pressure-test the circuits that matter for that pool instead of treating every Georgetown address like the same job.",
@@ -218,7 +218,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
         {
           question: "How much does leak detection cost in Georgetown?",
           answer:
-            "Residential detection starts at $650 for a basic pool with a single pump and $750 for pool and spa with a single pump. If a residential pool is losing more than ½ inch per day and we cannot find the leak after testing, you pay only the $120 down payment.",
+            "Residential leak detection is $650 for a swimming pool only or spa only, and $750 for a swimming pool and spa combination. If a residential pool is losing more than ½ inch per day and we cannot find the leak after testing, you will only be responsible for our $120 service call fee, provided the applicable leak detection requirements and conditions have been met.",
         },
       ],
     },
@@ -373,7 +373,7 @@ const cityServiceLocal: Record<string, Partial<Record<ServiceSlug, CityServiceLo
         {
           question: "How much does leak detection cost in Round Rock?",
           answer:
-            "Residential detection starts at $650 for a basic pool with a single pump and $750 for pool and spa. In-floor systems start at $400 extra with up to 20 heads included. The $120 down-payment guarantee applies to residential pools losing more than ½ inch per day if we cannot find the leak after testing.",
+            "Residential leak detection is $650 for a swimming pool only or spa only, and $750 for a swimming pool and spa combination. In-floor systems start at $400 extra with up to 20 heads included. Our Leak Detection Guarantee applies to residential pools losing more than ½ inch per day if we cannot find the leak after testing.",
         },
       ],
     },

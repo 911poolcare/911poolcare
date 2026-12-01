@@ -17,14 +17,14 @@ import { Section } from "@/components/ui/Section";
 export const metadata: Metadata = {
   title: "Pool Repair & Renovation Gallery Austin TX",
   description:
-    "Before-and-after pool renovations, leak detection / repair, and equipment work from 911 Pool Care across Austin and Central Texas.",
+    "Before-and-after pool renovations, leak detection & repair, and equipment work from 911 Pool Care across Austin and Central Texas.",
   alternates: {
     canonical: `${site.urls.site}/gallery`,
   },
   openGraph: {
     title: `Pool Repair & Renovation Gallery | ${site.name}`,
     description:
-      "Before-and-after pool renovations, leak detection / repair, and equipment work across Central Texas.",
+      "Before-and-after pool renovations, leak detection & repair, and equipment work across Central Texas.",
     url: `${site.urls.site}/gallery`,
     images: [defaultOpenGraphImage],
   },

@@ -1,6 +1,5 @@
 import { bbbProfileUrl, tdlrRaicLicenseUrl, texasLicensing } from "@/content/credentials";
-import { leakDetectionProcessIntro } from "@/content/leak-detection";
-import { faqs, leakDetectionProcess } from "@/content/trust";
+import { faqs } from "@/content/trust";
 import { getFeaturedGoogleReviews } from "@/content/testimonials";
 import { poolCareOffering } from "@/content/service-offering";
 import { services } from "@/content/services";
@@ -82,7 +81,7 @@ export function getLocalBusinessSchema() {
     ],
     knowsAbout: [
       "pool leak detection",
-      "pool leak detection / repair",
+      "pool leak detection and repair",
       "Leaktronics leak detection",
       "Anderson Leakalyzer",
       "pool equipment repair",
@@ -206,18 +205,3 @@ export function getServiceSchema(options: {
   };
 }
 
-export function getLeakDetectionHowToSchema() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    name: "How 911 Pool Care finds and repairs a pool leak",
-    description: leakDetectionProcessIntro,
-    url: `${site.urls.site}/#leak-process`,
-    step: leakDetectionProcess.map((item) => ({
-      "@type": "HowToStep",
-      position: Number(item.step),
-      name: item.title,
-      text: item.description,
-    })),
-  };
-}

@@ -26,24 +26,24 @@ export function isPrimaryService(slug: string): boolean {
 export const services: Service[] = [
   {
     slug: "pool-leak-detection",
-    title: "Pool Leak Detection / Repair",
+    title: "Pool Leak Detection & Repair",
     description:
-      "Pool leak detection / repair in Austin and Central Texas — Leaktronics & Anderson systems, dye testing, pressure testing, pipe cameras, then we complete the repair.",
+      "Pool leak detection and repair across Greater Austin — Leaktronics & Anderson systems, dye testing, pressure testing, pipe cameras, then we complete the repair.",
     image: serviceHeroImages["pool-leak-detection"].src,
     imageAlt: serviceHeroImages["pool-leak-detection"].alt,
     headline: leakDetectionSeo.hubHeadline,
     intro:
-      "Need pool leak detection / repair in Austin or Greater Austin? We locate the source with dye testing, pressure testing, pipe cameras, and listening gear in and around the pool — then we complete the repair. Leaktronics and Anderson systems help us pinpoint plumbing, shell, and equipment leaks so you stop wasting water. Fair pricing and clear answers, every time.",
+      "Is your swimming pool losing water? Our experienced leak detection specialists locate hidden leaks in pool plumbing, skimmers, fittings, pool shells and equipment. We don't just find the leak — we fix it.",
     highlights: [
-      "Pool leak detection / repair after we confirm the source — often the same visit",
+      "Find the leak, then complete the repair — often the same visit",
+      "Greater Austin service area with transparent residential pricing",
       "Dye testing & pressure testing to locate all leak sources",
       "Pipe cameras, in-pool & out-of-pool listening devices, and locating gear",
       "Leaktronics and Anderson leak detection systems",
       `Transparent residential detection pricing from $${pricing.leakDetection.poolOnlySinglePump}`,
-      `Residential guarantee: if we can't find the leak, pay only $${pricing.leakDetection.downPayment} down`,
+      `Our Leak Detection Guarantee: if a qualifying residential pool loses more than ½″/day and we cannot locate the leak, you pay only the $${pricing.leakDetection.downPayment} service call fee`,
     ],
-    metaDescription:
-      `Pool leak detection / repair in Austin, TX — we find the leak with Leaktronics & Anderson systems, then complete the repair. Dye testing, pressure testing, pipe cameras. From $${pricing.leakDetection.poolOnlySinglePump}. Call 512-947-2023.`,
+    metaDescription: leakDetectionSeo.hubMetaDescription,
   },
   {
     slug: "pool-equipment-repair",
@@ -111,7 +111,7 @@ export const services: Service[] = [
 ];
 
 export const serviceOptions = [
-  { value: "leak-detection", label: "Pool Leak Detection / Repair" },
+  { value: "leak-detection", label: "Pool Leak Detection & Repair" },
   { value: "renovation", label: "Pool Renovation & Replastering" },
   { value: "equipment-repair", label: "Pool Equipment Repair & Replacement" },
   { value: "inspection", label: "Pool Inspection" },

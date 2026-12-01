@@ -40,7 +40,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does pool leak detection cost in Cedar Park?",
           answer:
-            "Residential leak detection starts at $650 for a basic pool with a single pump. Pool and spa with a single pump is $750. For residential pools losing more than ½ inch per day, if we cannot locate the leak after on-site testing you pay only the $120 down payment.",
+            "Residential leak detection is $650 for a swimming pool only or spa only, and $750 for a swimming pool and spa combination. For residential pools losing more than ½ inch per day, if we cannot locate the leak after on-site testing you will only be responsible for our $120 service call fee, provided the applicable leak detection requirements and conditions have been met.",
         },
         {
           question: "Why do Cedar Park pools leak under the deck?",
@@ -170,7 +170,7 @@ export const extraCityServiceLocal: Record<
     "pool-leak-detection": {
       heroIntro:
         "Leander is our home base. Crystal Falls and Block House Creek still lose water at fittings and underground lines; Travisso and Palmera Ridge more often leak at spas and newer fittings. We verify the loss, locate it, and repair it.",
-      title: "Pool leak detection / repair in the city where our shop is",
+      title: "Pool leak detection and repair in the city where our shop is",
       paragraphs: [
         "Crystal Falls, Block House Creek, Mason Creek, Oak Creek, and Savannah have a lot of 1990s–2000s gunite. Those pools leak at fittings, buried PVC, and coping joints. Travisso, Bar W Ranch, and Palmera Ridge are newer: spas, longer equipment runs, and fittings that fail while the shell still looks new.",
         "Leander jobs we have already done include a Leakalyzer setup to confirm water loss, an underground PVC repair under the deck, and a shell crack at the coping. The same crew finds the leak and fixes it. We do not hand the locate to another company.",
@@ -184,13 +184,13 @@ export const extraCityServiceLocal: Record<
         "Same crew locates and repairs",
         "Older subdivision gunite and newer Travisso spas on the same route",
         "Appointments often available within the week",
-        "Residential down-payment guarantee when we cannot locate a qualifying leak",
+        "Our Leak Detection Guarantee when we cannot locate a qualifying leak",
       ],
       faqs: [
         {
           question: "How much does pool leak detection cost in Leander?",
           answer:
-            "Residential leak detection starts at $650 for a basic pool with a single pump. Pool and spa with a single pump is $750. If a residential pool is losing more than ½ inch per day and we cannot locate the leak after on-site testing, you pay only the $120 down payment.",
+            "Residential leak detection is $650 for a swimming pool only or spa only, and $750 for a swimming pool and spa combination. If a residential pool is losing more than ½ inch per day and we cannot locate the leak after on-site testing, you will only be responsible for our $120 service call fee, provided the applicable leak detection requirements and conditions have been met.",
         },
         {
           question: "How fast can you get to a leak in Crystal Falls or Travisso?",
@@ -251,7 +251,7 @@ export const extraCityServiceLocal: Record<
         "Chris is the project manager from the free on-site consultation through walkthrough. Pebble Tec and Pebble Sheen are applied only by certified installers. Consults for Leander are often available within the week.",
       ],
       typicalPools:
-        "1990s–2000s gunite due for replaster in Crystal Falls, Block House Creek, and Savannah; newer Travisso and Palmera Ridge pools that more often need tile, coping, or a leak detection / repair than a full resurface.",
+        "1990s–2000s gunite due for replaster in Crystal Falls, Block House Creek, and Savannah; newer Travisso and Palmera Ridge pools that more often need tile, coping, or a leak detection & repair than a full resurface.",
       highlights: [
         "Leak-check every Leander pool before plaster",
         "Replaster plus a follow-up look at the new tile and finish",
@@ -274,7 +274,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does Leander pool replastering cost?",
           answer:
-            `${pricing.renovation.startingSummary} ${pricing.renovation.fullRenovationSummary} Shell size, tile, coping, and any leak detection / repair still change the final quote.`,
+            `${pricing.renovation.startingSummary} ${pricing.renovation.fullRenovationSummary} Shell size, tile, coping, and any leak detection & repair still change the final quote.`,
         },
       ],
     },
@@ -340,7 +340,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does pool leak detection cost in Liberty Hill?",
           answer:
-            "Residential leak detection starts at $650 for a basic pool with a single pump. Pool and spa with a single pump is $750. If a residential pool is losing more than ½ inch per day and we cannot locate the leak after on-site testing, you pay only the $120 down payment.",
+            "Residential leak detection is $650 for a swimming pool only or spa only, and $750 for a swimming pool and spa combination. If a residential pool is losing more than ½ inch per day and we cannot locate the leak after on-site testing, you will only be responsible for our $120 service call fee, provided the applicable leak detection requirements and conditions have been met.",
         },
         {
           question: "Can you find a leak under rock without digging up the yard?",
@@ -424,7 +424,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does Liberty Hill pool replastering cost?",
           answer:
-            `${pricing.renovation.startingSummary} ${pricing.renovation.fullRenovationSummary} Lot access, tile, coping, and any leak detection / repair still change the final quote.`,
+            `${pricing.renovation.startingSummary} ${pricing.renovation.fullRenovationSummary} Lot access, tile, coping, and any leak detection & repair still change the final quote.`,
         },
       ],
     },
@@ -474,7 +474,7 @@ export const extraCityServiceLocal: Record<
       paragraphs: [
         "Blackhawk, Heatherwilde, and the older east-side yards have gunite and plumbing that have been in expansive clay for decades. Falcon Pointe, Springbrook, Avalon, and Villages of Hidden Lake added spas and longer runs in the 2000s. Both lose water. The older pools leak at skimmers, lights, and buried returns. The newer ones leak at spa valves and fittings.",
         "Pflugerville leak work has included an underground return line exposed for repair after it was located — not a trench across the yard on a hunch. Homeowners here often notice the problem when the level drops overnight or the autofill runs for hours after sundown. We Leakalyzer-check that before a full detection.",
-        "Most Pflugerville appointments are scheduled within 3–5 business days from Leander. Residential detection starts at $650, with the $120 down-payment guarantee when a qualifying pool's leak cannot be found.",
+        "Most Pflugerville appointments are scheduled within 3–5 business days from Leander. Residential detection starts at $650, with Our Leak Detection Guarantee when a qualifying pool's leak cannot be found.",
       ],
       typicalPools:
         "Older gunite in Blackhawk and Heatherwilde, and 2000s production pools with spas in Falcon Pointe, Springbrook, Avalon, and Villages of Hidden Lake.",
@@ -490,7 +490,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does pool leak detection cost in Pflugerville?",
           answer:
-            "Residential leak detection starts at $650 for a basic pool with a single pump. Pool and spa with a single pump is $750. If a residential pool is losing more than ½ inch per day and we cannot locate the leak after on-site testing, you pay only the $120 down payment.",
+            "Residential leak detection is $650 for a swimming pool only or spa only, and $750 for a swimming pool and spa combination. If a residential pool is losing more than ½ inch per day and we cannot locate the leak after on-site testing, you will only be responsible for our $120 service call fee, provided the applicable leak detection requirements and conditions have been met.",
         },
         {
           question: "My Pflugerville autofill runs all night. Is that a leak?",
@@ -564,7 +564,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How do I know if my Pflugerville pool needs replastering?",
           answer:
-            "Rough plaster, stains that do not come off, or a Blackhawk or Heatherwilde surface that is decades old usually means replaster. A Falcon Pointe pool might only need tile or a leak detection / repair. The free consultation is the honest answer for the pool in front of us.",
+            "Rough plaster, stains that do not come off, or a Blackhawk or Heatherwilde surface that is decades old usually means replaster. A Falcon Pointe pool might only need tile or a leak detection & repair. The free consultation is the honest answer for the pool in front of us.",
         },
         {
           question: "Do you leak-check before replastering in Pflugerville?",
@@ -574,7 +574,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does Pflugerville pool replastering cost?",
           answer:
-            `${pricing.renovation.startingSummary} ${pricing.renovation.fullRenovationSummary} Shell, tile, coping, access, and any leak detection / repair still change the final quote.`,
+            `${pricing.renovation.startingSummary} ${pricing.renovation.fullRenovationSummary} Shell, tile, coping, access, and any leak detection & repair still change the final quote.`,
         },
       ],
     },
@@ -624,7 +624,7 @@ export const extraCityServiceLocal: Record<
       paragraphs: [
         "Established pools in Holland Hills, Sunset Acres, and Cottonwood Creek are old enough to leak at fittings and buried lines. Kissing Tree added a large set of backyard pools that are now in daily use. La Cima and the west side are newer Hill Country builds with spas and longer runs. Downtown and river-corridor lots pick up extra humidity, which is why a small drop gets blamed on the weather.",
         "A cover or a night with the autofill off tells you more than a glance at the waterline. We still measure it. If the pool is losing more than about ½ inch a day, it is usually a leak. We serve San Marcos from Leander and confirm timing when you call — it is a longer drive than Cedar Park, and we will not pretend otherwise.",
-        "Detection starts at $650 for a basic residential pool with one pump. The same crew repairs what we find. We do not publish a repair price until we know whether the leak is a fitting or a line under concrete.",
+        "Residential leak detection starts at $650 for a swimming pool or spa. The same crew repairs what we find. We do not publish a repair price until we know whether the leak is a fitting or a line under concrete.",
       ],
       typicalPools:
         "Established gunite in Holland Hills, Sunset Acres, and Cottonwood Creek; Kissing Tree backyard pools; newer La Cima and west-side builds with spas.",
@@ -634,13 +634,13 @@ export const extraCityServiceLocal: Record<
         "Newer La Cima spas and longer plumbing runs",
         "Shell, plumbing, and equipment leaks repaired by the same crew",
         "Scheduled from Leander — we confirm timing when you call",
-        "Residential detection from $650, with the $120 locate guarantee",
+        "Residential detection from $650, with Our Leak Detection Guarantee",
       ],
       faqs: [
         {
           question: "How much does pool leak detection cost in San Marcos?",
           answer:
-            "Residential leak detection starts at $650 for a basic pool with a single pump. Pool and spa with a single pump is $750. If a residential pool is losing more than ½ inch per day and we cannot locate the leak after on-site testing, you pay only the $120 down payment.",
+            "Residential leak detection is $650 for a swimming pool only or spa only, and $750 for a swimming pool and spa combination. If a residential pool is losing more than ½ inch per day and we cannot locate the leak after on-site testing, you will only be responsible for our $120 service call fee, provided the applicable leak detection requirements and conditions have been met.",
         },
         {
           question: "Is my San Marcos pool leaking or just evaporating near the river?",
@@ -724,7 +724,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does San Marcos pool replastering cost?",
           answer:
-            `${pricing.renovation.startingSummary} ${pricing.renovation.fullRenovationSummary} The shell, tile, coping, and any leak detection / repair still change the final quote.`,
+            `${pricing.renovation.startingSummary} ${pricing.renovation.fullRenovationSummary} The shell, tile, coping, and any leak detection & repair still change the final quote.`,
         },
       ],
     },
@@ -774,7 +774,7 @@ export const extraCityServiceLocal: Record<
       paragraphs: [
         "Belterra, Caliterra, Headwaters, and Highpointe put pools and spas on larger lots, with plumbing runs that travel under deck, limestone, and landscaping. Downtown Dripping Springs and the 290 corridor mix those newer communities with older backyard gunite. A leak on a long run does not look like a leak on a tight Cedar Park lot.",
         "Labeled Dripping Springs jobs include tile-to-plaster separation identified as the leak source, spa-wall cracks with calcium buildup, and a diver in the spa. That is the order of operations: verify the water is actually leaving, find the gap or the crack, then repair it. Many Hill Country homes are also on private wells, so a slow leak shows up on a well report or a water bill that should have been quiet.",
-        "We schedule Dripping Springs from Leander and confirm timing when you call. Residential detection starts at $650. If a qualifying residential pool is losing more than ½ inch a day and we cannot find the leak, you pay only the $120 down payment.",
+        "We schedule Dripping Springs from Leander and confirm timing when you call. Residential detection starts at $650. If a qualifying residential pool is losing more than ½ inch a day and we cannot find the leak, you will only be responsible for our $120 service call fee, provided the applicable leak detection requirements and conditions have been met.",
       ],
       typicalPools:
         "Belterra, Caliterra, Headwaters, and Highpointe pools and spas with long runs, plus older gunite along the 290 corridor and in downtown Dripping Springs.",
@@ -790,7 +790,7 @@ export const extraCityServiceLocal: Record<
         {
           question: "How much does pool leak detection cost in Dripping Springs?",
           answer:
-            "Residential leak detection starts at $650 for a basic pool with a single pump. Pool and spa with a single pump is $750. If a residential pool is losing more than ½ inch per day and we cannot locate the leak after on-site testing, you pay only the $120 down payment.",
+            "Residential leak detection is $650 for a swimming pool only or spa only, and $750 for a swimming pool and spa combination. If a residential pool is losing more than ½ inch per day and we cannot locate the leak after on-site testing, you will only be responsible for our $120 service call fee, provided the applicable leak detection requirements and conditions have been met.",
         },
         {
           question: "Do Dripping Springs spas leak differently than the pool?",

@@ -14,7 +14,6 @@ import { OurPromise } from "@/components/home/OurPromise";
 import { FeaturesGrid } from "@/components/home/FeaturesGrid";
 import { ServiceAreaChips } from "@/components/home/ServiceAreaChips";
 import { FaqJsonLd } from "@/components/seo/FaqJsonLd";
-import { HowToJsonLd } from "@/components/seo/HowToJsonLd";
 
 const Testimonials = dynamic(() =>
   import("@/components/home/Testimonials").then((module) => ({
@@ -36,11 +35,11 @@ const ContactSection = dynamic(() =>
 
 export const metadata: Metadata = {
   title: {
-    absolute: `Pool Leak Detection / Repair, Equipment & Renovations | ${site.name}`,
+    absolute: `Pool Leak Detection & Repair, Equipment & Renovations | ${site.name}`,
   },
   description: poolCareOffering.metaDescription,
   keywords: [
-    "pool leak detection / repair",
+    "pool leak detection & repair",
     "pool equipment repair",
     "pool renovation",
     "pool inspection",
@@ -54,7 +53,7 @@ export const metadata: Metadata = {
     canonical: site.urls.site,
   },
   openGraph: {
-    title: `Pool Leak Detection / Repair, Equipment & Renovations | ${site.name}`,
+    title: `Pool Leak Detection & Repair, Equipment & Renovations | ${site.name}`,
     description: poolCareOffering.metaDescription,
     url: site.urls.site,
     images: [defaultOpenGraphImage],
@@ -66,7 +65,6 @@ export default function HomePage() {
     <>
       <HeroLcpPreload />
       <FaqJsonLd />
-      <HowToJsonLd />
       <Hero />
       <LeakDetectionProcess />
       <RenovationSpotlight />

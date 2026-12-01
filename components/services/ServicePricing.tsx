@@ -10,7 +10,7 @@ export function ServicePricing({ serviceSlug }: ServicePricingProps) {
   if (serviceSlug === "pool-leak-detection") {
     return (
       <div className="mt-8 rounded-2xl border border-brand-200 bg-brand-50 p-6">
-        <h3 className="text-lg font-semibold text-slate-900">Leak detection / repair pricing</h3>
+        <h3 className="text-lg font-semibold text-slate-900">Leak detection & repair pricing</h3>
         <ul className="mt-4 space-y-3 text-sm text-slate-700">
           {pricing.leakDetection.pricingLines.map((line) => (
             <li key={line.label} className="flex flex-col gap-0.5 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
@@ -23,18 +23,39 @@ export function ServicePricing({ serviceSlug }: ServicePricingProps) {
               <span className="shrink-0 font-semibold text-brand-800">{line.value}</span>
             </li>
           ))}
-          <li className="flex flex-col gap-0.5 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
-            <span>
-              <span className="font-medium text-slate-900">Cold water dive</span>
-              <span className="mt-0.5 block text-slate-600">
-                {pricing.leakDetection.coldWaterDiveNote}
-              </span>
-            </span>
-            <span className="shrink-0 font-semibold text-brand-800">
-              +${pricing.leakDetection.coldWaterDiveFee}
-            </span>
-          </li>
         </ul>
+
+        <div className="mt-5 rounded-xl border border-brand-200 bg-white p-5">
+          <h4 className="font-semibold text-slate-900">
+            {pricing.leakDetection.inFloorExamplesHeading}
+          </h4>
+          <ul className="mt-3 space-y-2 text-sm text-slate-700">
+            {pricing.leakDetection.inFloorExamples.map((example) => (
+              <li
+                key={example.label}
+                className="flex items-start justify-between gap-4"
+              >
+                <span>{example.label}</span>
+                <span className="shrink-0 font-semibold text-brand-800">
+                  {example.value}
+                </span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-sm leading-relaxed text-slate-600">
+            {pricing.leakDetection.inFloorExamplesNote}
+          </p>
+        </div>
+
+        <div className="mt-5 rounded-xl border border-brand-200 bg-white p-5">
+          <h4 className="font-semibold text-slate-900">
+            {pricing.leakDetection.coldWaterDiveHeading}
+          </h4>
+          <p className="mt-2 text-sm leading-relaxed text-slate-700">
+            {pricing.leakDetection.coldWaterDiveNote}
+          </p>
+        </div>
+
         <p className="mt-5 text-sm leading-relaxed text-slate-700">
           {pricing.leakDetection.repairNote}
         </p>
@@ -56,12 +77,23 @@ export function ServicePricing({ serviceSlug }: ServicePricingProps) {
         </div>
 
         <div className="mt-6 rounded-xl border border-brand-200 bg-white p-5">
-          <h4 className="font-semibold text-slate-900">Residential down-payment guarantee</h4>
+          <h4 className="font-semibold text-slate-900">
+            {pricing.leakDetection.guaranteeHeading}
+          </h4>
           <p className="mt-2 text-sm leading-relaxed text-slate-700">
             {pricing.leakDetection.residentialGuaranteeDetail}
           </p>
           <p className="mt-3 text-xs leading-relaxed text-slate-500">
             {pricing.leakDetection.commercialNote} {pricing.leakDetection.partnerNote}
+          </p>
+        </div>
+
+        <div className="mt-6 rounded-xl border border-brand-200 bg-white p-5">
+          <h4 className="font-semibold text-slate-900">
+            {pricing.leakDetection.warrantiesHeading}
+          </h4>
+          <p className="mt-2 text-sm leading-relaxed text-slate-700">
+            {pricing.leakDetection.warrantiesSummary}
           </p>
         </div>
 

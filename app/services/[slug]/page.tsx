@@ -30,12 +30,15 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     slug === "pool-renovations"
       ? renovationSeo.title
       : slug === "pool-leak-detection"
-        ? leakDetectionSeo.title
+        ? { absolute: leakDetectionSeo.titleAbsolute }
         : slug === "pool-equipment-repair"
           ? "Pool Equipment Repair & Replacement | Central Texas"
           : slug === "pool-inspections"
             ? inspectionSeo.title
             : service.title;
+
+  const titleForSocial =
+    typeof title === "string" ? title : leakDetectionSeo.titleAbsolute;
 
   const canonical = `${site.urls.site}/services/${slug}`;
 
@@ -70,14 +73,18 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       canonical,
     },
     openGraph: {
-      title: `${title} | ${site.name}`,
+      title: titleForSocial.includes(site.name)
+        ? titleForSocial
+        : `${titleForSocial} | ${site.name}`,
       description: service.metaDescription,
       url: canonical,
       images: [{ url: service.image, alt: service.imageAlt }],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${title} | ${site.name}`,
+      title: titleForSocial.includes(site.name)
+        ? titleForSocial
+        : `${titleForSocial} | ${site.name}`,
       description: service.metaDescription,
     },
   };
