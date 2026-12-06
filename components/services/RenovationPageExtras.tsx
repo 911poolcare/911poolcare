@@ -365,8 +365,8 @@ export function RenovationPageExtras({ city }: RenovationPageExtrasProps) {
           <Container>
             <SectionHeading
               eyebrow="Service Areas"
-              title="Pool renovation near you"
-              description="Local replaster and remodel pages across Central Texas."
+              title="Pool replaster near you"
+              description="Local replaster and resurfacing pages across Central Texas."
             />
             <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
               {cities.map((area) => (
@@ -375,7 +375,7 @@ export function RenovationPageExtras({ city }: RenovationPageExtrasProps) {
                     href={getCityServicePath(renovationSlug, area.slug)}
                     className="block rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-brand-700 transition-colors hover:border-brand-300 hover:bg-brand-50"
                   >
-                    Pool renovation — {area.name}, TX
+                    Pool replaster in {area.name}, TX
                   </Link>
                 </li>
               ))}

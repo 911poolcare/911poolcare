@@ -187,8 +187,8 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
         <ServiceJsonLd
           name={
             city
-              ? `Pool renovation & replastering in ${city.name}, TX`
-              : "Pool renovation & replastering in Central Texas"
+              ? `Pool replaster in ${city.name}, TX`
+              : "Pool replaster and renovation in Central Texas"
           }
           serviceType="Pool renovation and replastering"
           description={
@@ -235,8 +235,8 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
             {isRenovations ? (
               <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-brand-200">
                 {city
-                  ? `Pool renovations & replastering · ${city.name}, TX`
-                  : "Pool renovations & replastering · Central Texas"}
+                  ? `Pool replaster & resurfacing · ${city.name}, TX`
+                  : "Pool replaster & resurfacing · Central Texas"}
               </p>
             ) : null}
             <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
@@ -389,10 +389,10 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
             {!city && service.slug === "pool-leak-detection" ? (
               <p className="mt-4 text-sm leading-relaxed text-brand-100">
                 <Link
-                  href={getCityServicePath(service.slug, "austin")}
+                  href={getCityServicePath(service.slug, "leander")}
                   className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white"
                 >
-                  Pool leak detection in Austin
+                  Pool leak detection in Leander
                 </Link>
                 {" · "}
                 <Link
@@ -403,10 +403,24 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
                 </Link>
                 {" · "}
                 <Link
-                  href={getCityServicePath(service.slug, "pflugerville")}
+                  href={getCityServicePath(service.slug, "austin")}
                   className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white"
                 >
-                  Pool leak detection in Pflugerville
+                  Pool leak detection in Austin
+                </Link>
+                {" · "}
+                <Link
+                  href={getCityServicePath(service.slug, "georgetown")}
+                  className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white"
+                >
+                  Pool leak detection in Georgetown
+                </Link>
+                {" · "}
+                <Link
+                  href={getCityServicePath(service.slug, "round-rock")}
+                  className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:decoration-white"
+                >
+                  Pool leak detection in Round Rock
                 </Link>
               </p>
             ) : !city && service.slug !== "pool-equipment-repair" ? (
@@ -511,7 +525,7 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
                   href={getCityServicePath("pool-renovations", city.slug)}
                   className="font-semibold text-brand-700 hover:text-brand-800"
                 >
-                  Pool renovations in {city.name} →
+                  Pool replaster in {city.name} →
                 </Link>
               </p>
             ) : null}

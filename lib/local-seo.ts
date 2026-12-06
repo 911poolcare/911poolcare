@@ -61,7 +61,7 @@ const priorityCityIntros: Record<string, Record<string, string>> = {
 
 export function getCityServiceHeadline(service: Service, city: City): string {
   if (service.slug === renovationSlug) {
-    return `Pool renovation & replastering in ${city.name}, TX`;
+    return `Pool replaster in ${city.name}, TX`;
   }
   if (service.slug === leakDetectionSlug) {
     return leakDetectionSeo.cityHeadline(city.name);

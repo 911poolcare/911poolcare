@@ -52,9 +52,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description: service.metaDescription,
     keywords: slug === "pool-renovations"
       ? [
-          "pool renovation Austin",
-          "pool coping repair",
+          "pool replaster Austin TX",
+          "pool resurfacing Austin TX",
           "pool replastering Austin TX",
+          "pool renovation Austin",
           "PebbleTec Austin",
           "pool remodel Central Texas",
         ]

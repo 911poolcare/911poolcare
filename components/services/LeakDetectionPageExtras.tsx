@@ -118,26 +118,40 @@ export function LeakDetectionPageExtras({ city }: LeakDetectionPageExtrasProps) 
             <p className="mt-8 text-center text-sm text-slate-600">
               Looking for a local page?{" "}
               <Link
-                href={getCityServicePath("pool-leak-detection", "austin")}
+                href={getCityServicePath("pool-leak-detection", "leander")}
                 className="font-semibold text-brand-700 hover:text-brand-800"
               >
-                Austin
+                Pool leak detection in Leander
               </Link>
               {", "}
               <Link
                 href={getCityServicePath("pool-leak-detection", "cedar-park")}
                 className="font-semibold text-brand-700 hover:text-brand-800"
               >
-                Cedar Park
+                Pool leak detection in Cedar Park
+              </Link>
+              {", "}
+              <Link
+                href={getCityServicePath("pool-leak-detection", "austin")}
+                className="font-semibold text-brand-700 hover:text-brand-800"
+              >
+                Pool leak detection in Austin
+              </Link>
+              {", "}
+              <Link
+                href={getCityServicePath("pool-leak-detection", "georgetown")}
+                className="font-semibold text-brand-700 hover:text-brand-800"
+              >
+                Pool leak detection in Georgetown
               </Link>
               {", or "}
               <Link
-                href={getCityServicePath("pool-leak-detection", "pflugerville")}
+                href={getCityServicePath("pool-leak-detection", "round-rock")}
                 className="font-semibold text-brand-700 hover:text-brand-800"
               >
-                Pflugerville
+                Pool leak detection in Round Rock
               </Link>
-              {" leak detection & repair."}
+              .
             </p>
           ) : (
             <p className="mt-8 text-center text-sm text-slate-600">
@@ -160,7 +174,7 @@ export function LeakDetectionPageExtras({ city }: LeakDetectionPageExtrasProps) 
                 href={getCityServicePath("pool-renovations", city.slug)}
                 className="font-semibold text-brand-700 hover:text-brand-800"
               >
-                renovations in {city.name}
+                pool replaster in {city.name}
               </Link>
               .
             </p>

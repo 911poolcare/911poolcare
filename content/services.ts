@@ -73,7 +73,7 @@ export const services: Service[] = [
       "Pool renovations start around $10,000 for a minimum-size pool with basic white plaster, full chip-out, and our 2-week Orenda startup. Most full renovations with tile, coping, and equipment upgrades run $18,000 to $30,000 depending on scope.",
     image: serviceHeroImages["pool-renovations"].src,
     imageAlt: serviceHeroImages["pool-renovations"].alt,
-    headline: "Pool renovation & replastering in Central Texas",
+    headline: "Pool replaster & renovation in Central Texas",
     intro:
       "Worn plaster, cracked coping, or a pool that's ready for a refresh? We renovate and remodel residential and commercial pools across Austin and Central Texas — Pebble Tec and Pebble Sheen by certified installers, plus MicroFusion, Stonescapes, Quartzscapes, marcite, tile, and coping. Pool renovations start around $10,000 for a minimum-size pool with basic white plaster, full chip-out, and our 2-week Orenda startup. Most full renovations with tile, coping, and equipment upgrades run $18,000 to $30,000 depending on scope. We leak-check every pool before we plaster, so problems don't get sealed in. Start with a free on-site consultation and a clear plan.",
     highlights: [

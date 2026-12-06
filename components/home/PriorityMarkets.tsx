@@ -53,18 +53,29 @@ export function PriorityMarkets() {
                 </ul>
 
                 <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-                  <Button href={getCityHubPath(hub.slug)} size="md">
-                    Pool care in {hub.name}
+                  <Button
+                    href={getCityServicePath("pool-leak-detection", hub.slug)}
+                    size="md"
+                  >
+                    Pool leak detection in {hub.name}
                     <ArrowRight className="h-4 w-4" aria-hidden />
                   </Button>
                   <Button
-                    href={getCityServicePath("pool-leak-detection", hub.slug)}
+                    href={getCityServicePath("pool-renovations", hub.slug)}
                     variant="secondary"
                     size="md"
                   >
-                    Leak detection / repair
+                    Pool replaster in {hub.name}
                   </Button>
                 </div>
+                <p className="mt-3 text-sm">
+                  <Link
+                    href={getCityHubPath(hub.slug)}
+                    className="font-medium text-brand-700 hover:text-brand-800"
+                  >
+                    All pool services in {hub.name}
+                  </Link>
+                </p>
               </article>
             );
           })}
