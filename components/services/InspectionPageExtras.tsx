@@ -20,14 +20,7 @@ import { getCityServiceLocalFaqs } from "@/content/city-service-local";
 import { getCityServicePath } from "@/lib/local-seo";
 import { FaqJsonLd } from "@/components/seo/FaqJsonLd";
 import { site } from "@/content/site";
-import { getTeamForService } from "@/content/team";
-import {
-  getCityServiceGalleryImages,
-  getServiceGalleryImages,
-} from "@/content/media";
 import { Button } from "@/components/ui/Button";
-import { PhotoGallery } from "@/components/gallery/PhotoGallery";
-import { TeamSection } from "@/components/team/TeamSection";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -39,38 +32,10 @@ type InspectionPageExtrasProps = {
 export function InspectionPageExtras({ city }: InspectionPageExtrasProps) {
   const areaLabel = city ? `${city.name} and surrounding areas` : "Central Texas";
   const inspectorCredential = getCredentialById("cpi");
-  const galleryImages = city
-    ? getCityServiceGalleryImages("pool-inspections", city.slug, 6)
-    : getServiceGalleryImages("pool-inspections", 6);
-  const specialists = getTeamForService("pool-inspections");
   const faqs = city ? getCityServiceLocalFaqs(city.slug, "pool-inspections") : undefined;
 
   return (
     <>
-      {galleryImages.length > 0 ? (
-        <PhotoGallery
-          images={galleryImages}
-          title={
-            city
-              ? `On the job — ${city.name} pool inspections`
-              : "Certified pool inspections in the field"
-          }
-          description={
-            city
-              ? `Professional on-site inspection work in ${city.name} — documented with photo evidence in your written report.`
-              : "Professional on-site inspection work across Central Texas — documented with photo evidence in your written report."
-          }
-        />
-      ) : null}
-
-      <TeamSection
-        members={specialists}
-        muted
-        eyebrow="Your inspector"
-        title="CPI-certified inspections by Chris"
-        description="Chris — our General Manager and Certified Pool Inspector — performs the inspection and delivers the written report. Not a general home inspector guessing at the pool."
-      />
-
       <Section muted>
         <Container>
           <SectionHeading

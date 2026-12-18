@@ -61,7 +61,7 @@ export const inspectionChecklistBrand = {
   eyebrow: "7-point inspection",
   title: "Our 7-point pool inspection checklist",
   description:
-    "Every inspection follows the same documented checklist — performed by Chris, our CPI-certified inspector and General Manager — so buyers, sellers, and realtors get clear, consistent reporting.",
+    "Every inspection follows the same documented checklist — performed by a CPI-certified inspector — so buyers, sellers, and realtors get clear, consistent reporting.",
 } as const;
 
 export const inspectionDeliverables = [
