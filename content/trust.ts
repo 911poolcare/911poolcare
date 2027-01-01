@@ -78,7 +78,7 @@ export type FAQItem = {
 export const faqs: FAQItem[] = [
   {
     question: "What pool repair services do you offer?",
-    answer: `We are leak detection technicians, pool repair experts, and renovation specialists — ${poolCareOffering.inlineList}. We do not offer weekly pool cleaning.`,
+    answer: `We repair pools in Austin and Central Texas: ${poolCareOffering.inlineList}. We do not offer weekly pool cleaning.`,
   },
   {
     question: "Do you offer pool renovation and replastering?",
@@ -176,3 +176,20 @@ export const faqs: FAQItem[] = [
     answer: `Yes. We serve residential and commercial customers — ${formatServiceScopeDescriptionInline()} Whether it's a backyard pool, HOA amenity, or commercial property, we handle leak detection, ${poolEquipmentPhrase()}, renovations, and inspections.`,
   },
 ];
+
+const homepageFaqQuestions = [
+  "What pool repair services do you offer?",
+  "Do you offer weekly pool cleaning or maintenance?",
+  "How do I know if my pool has a leak?",
+  "How much does leak detection cost?",
+  "What areas do you serve?",
+  "Do you serve commercial properties?",
+] as const;
+
+export const homepageFaqs: FAQItem[] = homepageFaqQuestions.map((question) => {
+  const item = faqs.find((faq) => faq.question === question);
+  if (!item) {
+    throw new Error(`Missing homepage FAQ: ${question}`);
+  }
+  return item;
+});

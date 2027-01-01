@@ -31,7 +31,7 @@ export default function ServicesIndexPage() {
           as="h1"
           eyebrow="Our Services"
           title={poolCareOffering.servicesHeading}
-          description="Residential and commercial pools across Central Texas — veteran-owned, licensed, and insured."
+          description="Leak detection and repair, equipment repair, renovations, and inspections for residential and commercial pools. Veteran-owned, licensed, and insured."
         />
 
         <div className="grid gap-6 sm:grid-cols-2">
@@ -67,7 +67,14 @@ export default function ServicesIndexPage() {
         </div>
 
         <p className="mt-10 text-center text-sm text-slate-600">
-          Browse by city on our{" "}
+          Not sure where to start? See our{" "}
+          <Link
+            href="/services/pool-repair"
+            className="font-semibold text-brand-700 hover:text-brand-800"
+          >
+            pool repair overview
+          </Link>
+          , or browse by city on our{" "}
           <Link href="/areas" className="font-semibold text-brand-700 hover:text-brand-800">
             service areas page
           </Link>

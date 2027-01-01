@@ -34,7 +34,7 @@ export const services: Service[] = [
     imageAlt: serviceHeroImages["pool-leak-detection"].alt,
     headline: leakDetectionSeo.hubHeadline,
     intro:
-      "Is your swimming pool losing water? Our experienced leak detection specialists locate hidden leaks in pool plumbing, skimmers, fittings, pool shells and equipment. We don't just find the leak — we fix it.",
+      "Is your swimming pool losing water? Our experienced leak detection specialists locate hidden leaks in pool plumbing, skimmers, fittings, pool shells and equipment. We don't just find the leak — we complete the pool leak repair.",
     highlights: [
       "Find the leak, then complete the repair — often the same visit",
       "Greater Austin service area with transparent residential pricing",

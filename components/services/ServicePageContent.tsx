@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 import { CheckCircle2, Phone, MessageSquare } from "lucide-react";
 import { getServiceCtaLabel, getServiceSchedulingNote, pricing } from "@/content/pricing";
 import type { City } from "@/content/cities";
-import { cityOffersService, getCitiesForService } from "@/content/cities";
+import { cityOffersService, getCitiesForService, getNearbyCities } from "@/content/cities";
 import { getCityHub } from "@/content/city-hubs";
 import type { Service } from "@/content/services";
 import { services } from "@/content/services";
@@ -105,9 +105,11 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
   const otherServices = services
     .filter((s) => s.slug !== service.slug)
     .filter((s) => !city || cityOffersService(city, s.slug));
-  const otherCities = getCitiesForService(service.slug).filter(
-    (c) => !city || c.slug !== city.slug,
-  );
+  const otherCities = city
+    ? getNearbyCities(city.slug).filter((nearby) =>
+        cityOffersService(nearby, service.slug),
+      )
+    : getCitiesForService(service.slug);
 
   const headline = city ? getCityServiceHeadline(service, city) : service.headline;
   const intro = city ? getCityServiceIntro(service, city) : service.intro;
@@ -667,13 +669,15 @@ export function ServicePageContent({ service, city }: ServicePageContentProps) {
 
       {service.slug === "pool-equipment-repair" ? (
         <>
-          <TeamSection
-            members={getTeamForService("pool-equipment-repair")}
-            muted
-            eyebrow="Your equipment specialist"
-            title="RAIL-certified repair led by Danielle"
-            description={`Danielle — our head technician and Installer of Record (RAIL ${site.railCertified.displayNumber}) — focuses on pool electrical work, equipment repair, leak detection, and quality control. ${site.raicLicensed.inline}.`}
-          />
+          {city ? null : (
+            <TeamSection
+              members={getTeamForService("pool-equipment-repair")}
+              muted
+              eyebrow="Your equipment specialist"
+              title="RAIL-certified repair led by Danielle"
+              description={`Danielle — our head technician and Installer of Record (RAIL ${site.railCertified.displayNumber}) — focuses on pool electrical work, equipment repair, leak detection, and quality control. ${site.raicLicensed.inline}.`}
+            />
+          )}
           <EquipmentPageExtras city={city} />
         </>
       ) : null}

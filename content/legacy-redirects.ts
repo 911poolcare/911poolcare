@@ -129,17 +129,6 @@ export const legacyRedirects: LegacyRedirect[] = [
     destination: "/services/pool-renovations/:path*",
     permanent: true,
   },
-  {
-    source: "/services/pool-repair",
-    destination: "/services/pool-equipment-repair",
-    permanent: true,
-  },
-  {
-    source: "/services/pool-repair/:path*",
-    destination: "/services/pool-equipment-repair/:path*",
-    permanent: true,
-  },
-
   // Common Wix page aliases
   { source: "/contact-us", destination: "/contact", permanent: true },
   { source: "/about-us", destination: "/about", permanent: true },
@@ -153,7 +142,7 @@ export const legacyRedirects: LegacyRedirect[] = [
   { source: "/services/pool-leak-repair/austin", destination: "/services/pool-leak-detection/austin", permanent: true },
   { source: "/pool-renovation", destination: "/services/pool-renovations", permanent: true },
   { source: "/pool-renovations", destination: "/services/pool-renovations", permanent: true },
-  { source: "/pool-repair", destination: "/services/pool-equipment-repair", permanent: true },
+  { source: "/pool-repair", destination: "/services/pool-repair", permanent: true },
   { source: "/pool-inspections", destination: "/services/pool-inspections", permanent: true },
   { source: "/pool-inspection", destination: "/services/pool-inspections", permanent: true },
 

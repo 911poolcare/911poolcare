@@ -5,15 +5,10 @@ import { Hero } from "@/components/home/Hero";
 import { poolCareOffering } from "@/content/service-offering";
 import { defaultOpenGraphImage } from "@/content/og-images";
 import { site } from "@/content/site";
-import { PriorityMarkets } from "@/components/home/PriorityMarkets";
-import { RenovationSpotlight } from "@/components/home/RenovationSpotlight";
 import { ServicesPreview } from "@/components/home/ServicesPreview";
-import { PartnerSection } from "@/components/home/PartnerSection";
-import { LeakDetectionProcess } from "@/components/home/LeakDetectionProcess";
-import { OurPromise } from "@/components/home/OurPromise";
-import { FeaturesGrid } from "@/components/home/FeaturesGrid";
 import { ServiceAreaChips } from "@/components/home/ServiceAreaChips";
 import { FaqJsonLd } from "@/components/seo/FaqJsonLd";
+import { homepageFaqs } from "@/content/trust";
 
 const Testimonials = dynamic(() =>
   import("@/components/home/Testimonials").then((module) => ({
@@ -33,12 +28,15 @@ const ContactSection = dynamic(() =>
   })),
 );
 
+const homeTitle = `Pool Repair Austin TX | Leak Detection & Repair | ${site.name}`;
+
 export const metadata: Metadata = {
   title: {
-    absolute: `Pool Leak Detection & Repair, Equipment & Renovations | ${site.name}`,
+    absolute: homeTitle,
   },
   description: poolCareOffering.metaDescription,
   keywords: [
+    "pool repair Austin TX",
     "pool leak detection & repair",
     "pool equipment repair",
     "pool renovation",
@@ -53,7 +51,7 @@ export const metadata: Metadata = {
     canonical: site.urls.site,
   },
   openGraph: {
-    title: `Pool Leak Detection & Repair, Equipment & Renovations | ${site.name}`,
+    title: homeTitle,
     description: poolCareOffering.metaDescription,
     url: site.urls.site,
     images: [defaultOpenGraphImage],
@@ -64,18 +62,12 @@ export default function HomePage() {
   return (
     <>
       <HeroLcpPreload />
-      <FaqJsonLd />
+      <FaqJsonLd items={homepageFaqs} />
       <Hero />
-      <LeakDetectionProcess />
-      <RenovationSpotlight />
-      <PriorityMarkets />
       <ServicesPreview />
-      <ServiceAreaChips />
-      <PartnerSection />
-      <OurPromise />
       <Testimonials />
-      <FeaturesGrid />
-      <FAQ />
+      <ServiceAreaChips />
+      <FAQ items={homepageFaqs} />
       <ContactSection />
     </>
   );

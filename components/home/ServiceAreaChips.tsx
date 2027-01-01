@@ -13,12 +13,11 @@ export function ServiceAreaChips() {
           Service areas
         </p>
         <h2 className="mt-2 text-center text-2xl font-bold text-slate-900 sm:text-3xl">
-          Pool services across Central Texas
+          Pool repair across Central Texas
         </h2>
         <p className="mx-auto mt-3 max-w-2xl text-center text-sm leading-relaxed text-slate-600 sm:text-base">
           Leak detection, equipment repair, renovations, and inspections in the
-          communities we serve — including markets still building search
-          visibility.
+          communities we serve.
         </p>
         <ul className="mt-6 flex flex-wrap justify-center gap-2">
           {cities.map((city) => (

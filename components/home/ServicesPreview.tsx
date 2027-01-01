@@ -28,9 +28,9 @@ export function ServicesPreview() {
 
           eyebrow="Our Services"
 
-          title={poolCareOffering.servicesHeading}
+          title="How we help"
 
-          description="Residential and commercial pools across Central Texas — veteran-owned, licensed, and insured."
+          description="Leak detection and repair, equipment repair, renovations, and inspections across Austin and Central Texas."
 
         />
 

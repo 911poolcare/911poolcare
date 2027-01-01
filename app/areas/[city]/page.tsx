@@ -9,8 +9,10 @@ import { site } from "@/content/site";
 import { getCityServicePath } from "@/lib/local-seo";
 import { CityHubContent } from "@/components/areas/CityHubContent";
 import { NearbyAreas } from "@/components/areas/NearbyAreas";
+import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
+import { Phone, MessageSquare } from "lucide-react";
 
 type PageProps = {
   params: Promise<{ city: string }>;
@@ -81,8 +83,18 @@ function GenericCityPage({ city }: { city: City }) {
             <p className="mt-4 text-lg leading-relaxed text-slate-600">
               {city.renovationsOnly
                 ? `${site.name} currently serves ${city.name} for pool renovations and replaster projects — PebbleTec, tile, coping, and full remodels.`
-                : `${site.name} provides leak detection, equipment repair, renovations, and inspections throughout ${city.name} and surrounding Central Texas.`}
+                : `${site.name} provides pool repair in ${city.name}: leak detection and repair, equipment repair, renovations, and inspections. We are based in Leander and do not offer weekly pool cleaning.`}
             </p>
+            <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
+              <Button href={site.phoneHref} size="lg">
+                <Phone className="h-5 w-5" aria-hidden />
+                Call {site.phone}
+              </Button>
+              <Button href="/contact" variant="secondary" size="lg">
+                <MessageSquare className="h-5 w-5" aria-hidden />
+                Request Service
+              </Button>
+            </div>
           </div>
           <ul className="mx-auto max-w-lg space-y-3">
             {availableServices.map((service) => (

@@ -32,8 +32,8 @@ export function LeakDetectionPageExtras({ city }: LeakDetectionPageExtrasProps) 
     : leakDetectionFaqs;
   const specialists = getTeamForService("pool-leak-detection");
   const repairTitle = city
-    ? `Pool leak detection & repair in ${city.name}`
-    : "Pool leak detection & repair in Greater Austin";
+    ? `Pool leak repair in ${city.name}`
+    : "Pool leak repair in Greater Austin";
 
   return (
     <>
@@ -68,40 +68,60 @@ export function LeakDetectionPageExtras({ city }: LeakDetectionPageExtrasProps) 
         </Container>
       </Section>
 
-      <Section>
-        <Container>
-          <SectionHeading
-            eyebrow="Our process"
-            title="How pool leak detection and repair works"
-            description={`A clear path from water-loss check to approved repair across ${areaLabel}.`}
-          />
-          <ol className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
-            {leakDetectionServiceProcess.map((step) => (
-              <li
-                key={step.step}
-                className="rounded-2xl border border-brand-200 bg-brand-50/50 p-5"
+      {city ? (
+        <Section>
+          <Container className="max-w-3xl text-center">
+            <SectionHeading
+              eyebrow="Our process"
+              title={`How pool leak repair works in ${city.name}`}
+              description="We verify water loss, locate the leak, explain the repair, and complete approved work. The full process, methods, and crew details are on the main leak detection page."
+            />
+            <p className="mt-2 text-sm text-slate-600">
+              <Link
+                href="/services/pool-leak-detection"
+                className="font-semibold text-brand-700 hover:text-brand-800"
               >
-                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-brand-700 text-sm font-bold text-white">
-                  {step.step}
-                </span>
-                <h3 className="mt-4 text-base font-semibold text-slate-900">
-                  {step.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                  {step.description}
-                </p>
-              </li>
-            ))}
-          </ol>
-        </Container>
-      </Section>
+                See the full leak detection and repair process →
+              </Link>
+            </p>
+          </Container>
+        </Section>
+      ) : (
+        <Section>
+          <Container>
+            <SectionHeading
+              eyebrow="Our process"
+              title="How pool leak detection and repair works"
+              description={`A clear path from water-loss check to approved repair across ${areaLabel}.`}
+            />
+            <ol className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+              {leakDetectionServiceProcess.map((step) => (
+                <li
+                  key={step.step}
+                  className="rounded-2xl border border-brand-200 bg-brand-50/50 p-5"
+                >
+                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-brand-700 text-sm font-bold text-white">
+                    {step.step}
+                  </span>
+                  <h3 className="mt-4 text-base font-semibold text-slate-900">
+                    {step.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                    {step.description}
+                  </p>
+                </li>
+              ))}
+            </ol>
+          </Container>
+        </Section>
+      )}
 
       <Section muted>
         <Container>
           <SectionHeading
             eyebrow="Find it, then fix it"
             title={repairTitle}
-            description={`Pool leak detection and repair is a specialty — not an add-on. After we confirm the source in ${areaLabel}, we repair plumbing leaks, shell leaks, fittings, and equipment-pad leaks so the pool holds water again.`}
+            description={`Pool leak detection and pool leak repair is a specialty — not an add-on. After we confirm the source in ${areaLabel}, we repair plumbing leaks, shell leaks, fittings, and equipment-pad leaks so the pool holds water again.`}
           />
           <div className="mt-10 grid gap-6 sm:grid-cols-2">
             {leakRepairTypes.map((item) => (
@@ -182,40 +202,42 @@ export function LeakDetectionPageExtras({ city }: LeakDetectionPageExtrasProps) 
         </Container>
       </Section>
 
-      <Section>
-        <Container className="grid gap-10 lg:grid-cols-2 lg:items-start">
-          <div>
-            <SectionHeading
-              eyebrow="How we find leaks"
-              title={leakDetectionCertification.title}
-              description={leakDetectionCertification.description}
-              align="left"
-            />
-            <p className="mt-4 text-sm leading-relaxed text-slate-600">
-              {leakDetectionEquipmentBrands}
-            </p>
-            <p className="mt-4 text-sm leading-relaxed text-slate-700">
-              {leakDetectionPhilosophy}
-            </p>
-          </div>
+      {city ? null : (
+        <Section>
+          <Container className="grid gap-10 lg:grid-cols-2 lg:items-start">
+            <div>
+              <SectionHeading
+                eyebrow="How we find leaks"
+                title={leakDetectionCertification.title}
+                description={leakDetectionCertification.description}
+                align="left"
+              />
+              <p className="mt-4 text-sm leading-relaxed text-slate-600">
+                {leakDetectionEquipmentBrands}
+              </p>
+              <p className="mt-4 text-sm leading-relaxed text-slate-700">
+                {leakDetectionPhilosophy}
+              </p>
+            </div>
 
-          <div className="rounded-2xl border border-brand-200 bg-brand-50/60 p-6">
-            <h3 className="text-lg font-semibold text-slate-900">
-              Detection methods we use in {areaLabel}
-            </h3>
-            <ul className="mt-4 space-y-4">
-              {leakDetectionTools.map((tool) => (
-                <li key={tool.title}>
-                  <p className="font-medium text-slate-900">{tool.title}</p>
-                  <p className="mt-1 text-sm leading-relaxed text-slate-600">
-                    {tool.description}
-                  </p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </Container>
-      </Section>
+            <div className="rounded-2xl border border-brand-200 bg-brand-50/60 p-6">
+              <h3 className="text-lg font-semibold text-slate-900">
+                Detection methods we use in {areaLabel}
+              </h3>
+              <ul className="mt-4 space-y-4">
+                {leakDetectionTools.map((tool) => (
+                  <li key={tool.title}>
+                    <p className="font-medium text-slate-900">{tool.title}</p>
+                    <p className="mt-1 text-sm leading-relaxed text-slate-600">
+                      {tool.description}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </Container>
+        </Section>
+      )}
 
       <Section muted>
         <Container className="max-w-3xl">
@@ -263,14 +285,17 @@ export function LeakDetectionPageExtras({ city }: LeakDetectionPageExtrasProps) 
         </Container>
       </Section>
 
-      <TeamSection
-        members={specialists}
-        eyebrow="Your leak specialists"
-        title="Named technicians on every leak detection and repair"
-        description="Danielle leads leak detection, electrical, and equipment work as our RAIL-certified Installer of Record — so you know who's showing up."
-      />
-
-      <LeakRenoBridge from="leak" citySlug={city?.slug} />
+      {city ? null : (
+        <>
+          <TeamSection
+            members={specialists}
+            eyebrow="Your leak specialists"
+            title="Named technicians on every leak detection and repair"
+            description="Danielle leads leak detection, electrical, and equipment work as our RAIL-certified Installer of Record — so you know who's showing up."
+          />
+          <LeakRenoBridge from="leak" />
+        </>
+      )}
 
       <Section muted>
         <Container className="max-w-3xl">

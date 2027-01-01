@@ -10,8 +10,6 @@ import { Logo } from "@/components/ui/Logo";
 const navLinks = [
   { href: "/about", label: "About" },
   { href: "/services", label: "Services" },
-  { href: "/services/pool-renovations", label: "Renovations" },
-  { href: "/services/pool-leak-detection", label: "Leak Detection & Repair" },
   { href: "/gallery", label: "Gallery" },
   { href: "/areas", label: "Areas" },
   { href: "/contact", label: "Contact" },
@@ -31,14 +29,7 @@ export function Header() {
                 href={link.href}
                 className="shrink-0 text-sm font-medium text-slate-600 transition-colors hover:text-brand-700"
               >
-                {link.label === "Leak Detection & Repair" ? (
-                  <span className="block text-center leading-tight">
-                    Leak Detection
-                    <span className="block">&amp; Repair</span>
-                  </span>
-                ) : (
-                  link.label
-                )}
+                {link.label}
               </Link>
             ))}
           </nav>

@@ -192,7 +192,7 @@ export const leakDetectionFaqs = [
   {
     question: "Do you offer pool leak detection and repair in Austin?",
     answer:
-      "Yes. Pool leak detection and repair in Austin and Greater Austin is a core specialty — we locate the leak with Leaktronics and Anderson systems, then complete the repair. That includes plumbing leaks under decks, shell and crack leaks, skimmer and fitting leaks, and equipment-pad leaks. Many repairs happen the same visit once the source is confirmed.",
+      "Yes. Pool leak detection and pool leak repair in Austin and Greater Austin is a core specialty — we locate the leak with Leaktronics and Anderson systems, then complete the repair. That includes plumbing leaks under decks, shell and crack leaks, skimmer and fitting leaks, and equipment-pad leaks. Many repairs happen the same visit once the source is confirmed.",
   },
   {
     question: "How do you find and repair pool leaks?",
@@ -231,7 +231,7 @@ export const leakDetectionFaqs = [
 /** City-specific opening copy for local leak detection pages */
 export const cityLeakDetectionIntros: Record<string, string> = {
   austin:
-    "Need pool leak detection and repair in Austin? Summer heat hides water loss until the bill spikes. From Northwest Hills and Circle C to Steiner Ranch and Mueller, we find leaks in the shell, plumbing, and equipment — then complete the repair so you stop wasting water and avoid structural damage.",
+    "Need pool leak detection and pool leak repair in Austin? Summer heat hides water loss until the bill spikes. From Northwest Hills and Circle C to Steiner Ranch and Mueller, we find leaks in the shell, plumbing, and equipment — then complete the repair so you stop wasting water and avoid structural damage.",
   georgetown:
     "Georgetown's growth means more pools — and more leaks. In Sun City, Wolf Ranch, and established neighborhoods throughout Georgetown, we find the source and fix it before a small leak becomes deck damage or a high water bill.",
   leander:
